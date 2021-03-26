@@ -2,7 +2,7 @@
 
 ## Overview
 
-This game will be a platformer game, which is where the player must advance through ever-advancing side-scrolling levels while dodging obstacles, attacking enemies, and collecting power-ups and coins. 
+This game will be a platformer game, which is where the player must advance through a side-scrolling level while dodging obstacles, attacking enemies, and collecting power-ups and coins. 
 
 The game ends when the player loses all their health or runs out of time. 
 
@@ -10,20 +10,19 @@ The game ends when the player loses all their health or runs out of time.
 
 ## Game Details
 
-Game-play begins after selecting a difficulty and pressing play. Once the game begins, the player must move left, right, and jump to navigate the level and reach the end.
+Game-play begins after selecting a difficulty and pressing play. Once the game begins, the player must move left, right, and jump to navigate the level and reach the end. All while collecting coins and destroying enemies to get points. When the player touches an enemy, he loses health, unless he hits the enemy's head, in that case, the enemy is destroyed.
 
 
 
 ## Point System
 
-Jumping on enemies will increase the player's points. Collecting coins will increase the player's points. Once the player makes it to the end of the level, points will be given based on remaining time.
+Jumping on enemies will increase the player's points. Collecting coins will increase the player's points. Once the player makes it to the end of the level, and points will be given based on the remaining time.
 
 
 
 ## Difficulty Levels
 
-There will be three main levels easy, medium, and hard. A custom mode will allow the player to import a custom level that was previously exported from the level creator. The increasing difficulty level will cause more enemies to spawn, lower the amount of time for the player to complete levels, and make enemies deal more damage.
-
+There will be three main levels easy, medium, and hard. The increasing difficulty level will cause more enemies to spawn, lower the amount of time for the player to complete levels, and make enemies deal more damage. A custom mode will allow the player to import a custom level that was previously exported from the level creator. 
 
 
 ## Technical Aspects
@@ -44,25 +43,32 @@ There will be three main levels easy, medium, and hard. A custom mode will allow
 - Scoring
 - Difficulty Levels
 - Sound Effects
+- Side-scrolling game-play
+- Player Health
+- Basic enemies that move in a simple pattern
 - Cheat Mode
     - Invulnerability
     - Infinite Time
 - Save/Load Functionality
-- Ever-advancing Levels
 - Level Designer
 
-### 100%+
+### 100%
 
 - Power-ups
-- Enemies
+- More verity to enemies
+    - enemies that fly
+    - enemies that jump
 - Coins
-- Player Health
-- Schaub Mode
-- Side-scrolling game-play
 - Moving Platforms
 - Moving Clouds/Scenery
-- Infinite Mode
+
+
+
+### Bunus+
+- Schaub Mode
 - Boss Battles
+- Infinite Mode
+
 
 
 
