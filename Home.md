@@ -44,6 +44,8 @@ There will be three main levels easy, medium, and hard. The increasing difficult
 - Difficulty Levels
 - Sound Effects
 - Side-scrolling game-play
+- Basic enemies (fixed pattern of movement)
+- Basic obstacles
 - Player Health
 - Basic enemies that move in a simple pattern
 - Cheat Mode
@@ -55,17 +57,15 @@ There will be three main levels easy, medium, and hard. The increasing difficult
 ### 100%
 
 - Power-ups
-- More verity to enemies
+- Additional types of enemies with enhanced behaviors / movement
     - enemies that fly
     - enemies that jump
 - Coins
-- Moving Platforms
-- Moving Clouds/Scenery
-
-
 
 ### Bunus+
 - Schaub Mode
+- Moving Platforms
+- Moving Clouds/Scenery
 - Boss Battles
 - Infinite Mode
 
