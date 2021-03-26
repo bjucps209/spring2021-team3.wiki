@@ -24,14 +24,16 @@ Jumping on enemies will increase the player's points. Collecting coins will incr
 
 There will be three main levels easy, medium, and hard. The increasing difficulty level will cause more enemies to spawn, lower the amount of time for the player to complete levels, and make enemies deal more damage. A custom mode will allow the player to import a custom level that was previously exported from the level creator. 
 
+## Level-designer
+
+The Level-designer will be a standalone application to create levels that can be played in the full game. Levels will be created through a drag and drop interface, placing obstacles enemies, coins and power-ups. Once the level is complete, the level can be saved and exported so that these custom levels can be played in the playable game.
+
 
 ## Technical Aspects
 
 - Runs on Windows 10 and Ubuntu
 - Written in Java using the JavaFX GUI library
 - Will run at 1440x900 or greater resolution
-
-
 
 ## Features
 
@@ -61,6 +63,7 @@ There will be three main levels easy, medium, and hard. The increasing difficult
     - enemies that fly
     - enemies that jump
 - Coins
+- Additional built-in levels
 
 ### Bunus+
 - Schaub Mode
