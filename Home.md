@@ -45,7 +45,6 @@ The Level-designer will be a standalone application to create levels that can be
 - Scoring
 - Built-in Difficulty Levels
 - Sound Effects
-- Side-scrolling game-play
 - Basic enemies (fixed pattern of movement)
 - Basic obstacles
 - Player Health
@@ -57,7 +56,7 @@ The Level-designer will be a standalone application to create levels that can be
 
 ### 100%
 
-
+- Side-scrolling game-play
 - Power-ups
 - Additional types of enemies with enhanced behaviors / movement
     - enemies that fly
