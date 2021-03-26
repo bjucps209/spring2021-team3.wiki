@@ -43,7 +43,7 @@ The Level-designer will be a standalone application to create levels that can be
 - About Screen
 - Help Screen
 - Scoring
-- Difficulty Levels
+- Built-in Difficulty Levels
 - Sound Effects
 - Side-scrolling game-play
 - Basic enemies (fixed pattern of movement)
@@ -65,7 +65,7 @@ The Level-designer will be a standalone application to create levels that can be
 - Coins
 - Additional built-in levels
 
-### Bunus+
+### Bonus+
 - Schaub Mode
 - Moving Platforms
 - Moving Clouds/Scenery
