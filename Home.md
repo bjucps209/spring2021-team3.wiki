@@ -43,7 +43,7 @@ The Level-designer will be a standalone application to create levels that can be
 - About Screen
 - Help Screen
 - Scoring
-- Built-in Difficulty Levels
+- 2-3 Built-in Difficulty Levels
 - Sound Effects
 - Basic enemies (fixed pattern of movement)
 - Basic obstacles
