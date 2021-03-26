@@ -1,3 +1,5 @@
+# Project Proposal
+
 ## Overview
 
 This game will be a platformer game, which is where the player must advance through ever-advancing side-scrolling levels while dodging obstacles, attacking enemies, and collecting power-ups and coins. 
