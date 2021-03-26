@@ -49,7 +49,6 @@ The Level-designer will be a standalone application to create levels that can be
 - Basic enemies (fixed pattern of movement)
 - Basic obstacles
 - Player Health
-- Basic enemies that move in a simple pattern
 - Cheat Mode
     - Invulnerability
     - Infinite Time
@@ -57,6 +56,7 @@ The Level-designer will be a standalone application to create levels that can be
 - Level Designer
 
 ### 100%
+
 
 - Power-ups
 - Additional types of enemies with enhanced behaviors / movement
