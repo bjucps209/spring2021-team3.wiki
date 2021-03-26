@@ -47,6 +47,7 @@ The Level-designer will be a standalone application to create levels that can be
 - Sound Effects
 - Basic enemies (fixed pattern of movement)
 - Basic obstacles
+- Side-scrolling game-play
 - Player Health
 - Cheat Mode
     - Invulnerability
@@ -55,8 +56,6 @@ The Level-designer will be a standalone application to create levels that can be
 - Level Designer
 
 ### 100%
-
-- Side-scrolling game-play
 - Power-ups
 - Additional types of enemies with enhanced behaviors / movement
     - enemies that fly
