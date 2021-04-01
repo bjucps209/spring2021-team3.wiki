@@ -4,4 +4,5 @@
 | 2021/03/25 | Meeting to brainstorm game and work on project proposal | 1:00 |
 | 2021/03/26 | Updated Project specifications in the Proposal based on meeting with the instructor. | 0:15 |
 | 2021/03/29 | Meeting to discuss team member roles | 0:20 |
-|  | **Total** | **1:35** |
+| 2021/03/31 | Studied and worked on Design and Road Map | 0:40 |
+|  | **Total** | **2:15** |
