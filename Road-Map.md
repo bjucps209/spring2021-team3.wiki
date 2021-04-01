@@ -27,10 +27,10 @@
 | --- | --- | --- | ---: |
 | Basic Game Logic | B-level |  | |
 | Main Menu (High Score, Help, Title, About) | B-Level | | |
-|Title Screen|Reshi|Required|Not Started|  
-|HighScores Load/Save|Reshi|Required|Not Started|
 | Serialization/De-serialization| B-level | | |
 | Basic Level Designer | B-level | Zuehlk | | |
+|Title Screen|Required|Reshi|Not Started|  
+|HighScores Load/Save|Required|Reshi|Not Started|
 | Sound Effects | B-level | | |
 | Basic Enemies | B-level | |
 | Basic Obstacles | B-level | |
@@ -63,9 +63,9 @@
 | Flying Enemies | A-Level | | |
 | Jumping Enemies | A-Level| | 
 | Additional built-in levels | A-Level | | |
-|Help Screen|Reshi|Required|Not Started|
-|About Screen|Reshi|Required|Not Started|
-|Qualifying Highscores|Reshi|Required| Not Started|
+|Help Screen|Required|Reshi|Not Started|
+|About Screen|Required|Reshi|Not Started|
+|Qualifying Highscores|Required|Reshi|Not Started|
 
 
 ## Release Candidate: Saturday April 24
@@ -84,8 +84,8 @@
 | Moving Clouds/Scenery | Bonus | | |
 | Boss Battle | Bonus | | |
 | Infinite Mode | Bonus | | |
-|Highscores screen|Reshi|Required|Not Started|
-|New Highscore congratulations screen|Reshi|Not required|Not Started|
+|Highscores screen|Required|Reshi|Not Started|
+|New Highscore congratulations screen|Not required|Reshi|Not Started|
 
 
 
