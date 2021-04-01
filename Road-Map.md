@@ -90,3 +90,12 @@
 | Update README | Required | | |
 | Fix Bugs | Required | Everyone | | |
 
+## Developer Ownership
+|Key Responsibility |Team Member|
+|-----------------|------------|
+|Game Play| Luke|
+|Serialization | Rebecca|
+|Level Builder| Christopher|
+|Auxiliary screens | Reshi|
+
+
