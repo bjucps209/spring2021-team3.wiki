@@ -22,7 +22,7 @@ Jumping on enemies will increase the player's points. Collecting coins will incr
 
 ## Difficulty Levels
 
-There will be three main levels easy, medium, and hard. The increasing difficulty level will cause more enemies to spawn, lower the amount of time for the player to complete levels, and make enemies deal more damage. A custom mode will allow the player to import a custom level that was previously exported from the level-desighner. 
+There will be three main levels easy, medium, and hard. The increasing difficulty level will cause more enemies to spawn, lower the amount of time for the player to complete levels, and make enemies deal more damage. A custom mode will allow the player to import a custom level that was previously exported from the level-designer. 
 
 ## Level-designer
 
