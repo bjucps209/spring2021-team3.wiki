@@ -28,7 +28,7 @@
 | Basic Game Logic | B-level |  | |
 | Main Menu (High Score, Help, Title, About) | B-Level | | |
 | Serialization/De-serialization| B-level | | |
-| Basic Level Designer | B-level | Zuehlk | | |
+| Basic Level Designer | Required | Zuehlk | | |
 |Title Screen|Required|Reshi|Not Started|  
 |HighScores Load/Save|Required|Reshi|Not Started|
 | Sound Effects | B-level | | |
@@ -36,7 +36,6 @@
 | Basic Obstacles | B-level | |
 | Cheat Mode | B-Level | | |
 | Save/Load Working | B-Level | |
-| Level Designer Working | B-Level | |
 | 1 working lvl | B-level| | |
 | Player Health | B-Level | | |
 | Easy Difficulty | B-level | |
