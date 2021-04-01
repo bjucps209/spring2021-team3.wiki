@@ -5,4 +5,5 @@
 | 2021/03/26 | Discussion on basic game design with Dr. Shaub | 0:30 |
 | 2021/03/29 | Discussion on positions for team members | 0:15 |
 | 2021/03/31 | Worked On Road Map | 0:15 |
-|  | **Total** | **2:00** |
+| 2021/03/31 | Level Designer design | 0:20 |
+|  | **Total** | **2:20** |
