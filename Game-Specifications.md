@@ -1,20 +1,35 @@
-# Game Specifications
+# Dino Adventure Specifications
 
-## Overview
+This document contains the specifications of our Dino Adventure Game.
+
+## Characters and Objects
+
+## Story
 
 ## Gameplay
 
-### Menus
+### Player Health
 
-### Interface and COntrols
+### Level Design 
 
-### Levels and Level Progression
+### Player Death
 
-### SCoring
+### Enemy Death
 
-### Difficulty Levels
+### Game Controls
 
-### Cheat Mode
+## Scoring
 
 ## Level Designer
+
+## Menus
+
+### Title Screen
+
+### Help Screen
+
+### About Screen
+
+
+
 
