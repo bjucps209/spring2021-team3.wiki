@@ -3,6 +3,7 @@ A text file holds the list of high scores. The data values in the file appear in
 
 ##Design Review
 Date: Time: Reviewer:
+
 #Recommended Revisions
 |Revision|Status|
 |--------|------|
