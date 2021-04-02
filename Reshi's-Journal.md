@@ -5,4 +5,5 @@
 | 2021/03/26 | Updated Project specifications in the Proposal based on meeting with the instructor. | 0:15 |
 | 2021/03/29 | Meeting to discuss team member roles | 0:20 |
 | 2021/03/31 | Studied and worked on Design and Road Map | 0:40 |
-|  | **Total** | **2:15** |
+| 2021/04/1 | Worked on Design, classes and methods for list of high scores and each score| 3:15 |
+|  | **Total** | **5:30** |
