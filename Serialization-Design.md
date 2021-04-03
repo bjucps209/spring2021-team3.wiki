@@ -25,7 +25,8 @@ The load method will use DataOutputStream to read the binary file and set the mo
 
 * [Serialization test](https://github.com/bjucps209/spring2021-team3/blob/main/src/model/SerializationTest.java)
 
-##Design Review
+## Design Review
+
 4/3/2021
 
 Luke Darling reviewed my serialization.
