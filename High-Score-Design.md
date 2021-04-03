@@ -14,8 +14,7 @@ A text file holds the list of high scores. The data values in the file appear in
 * [Unit Test Utility](https://github.com/bjucps209/spring2021-team3/blob/main/src/UnitTestUtil.java)
 
 ## Design Review
-Date: Time: Reviewer:
+Date:4/3/21 Time:5:23-5:33 Reviewer: Christopher Zuehlke
 
 ## Recommended Revisions
-|Revision|Status|
-|--------|------|
+None
