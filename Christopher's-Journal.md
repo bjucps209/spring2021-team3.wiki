@@ -7,4 +7,5 @@
 | 2021/03/31 | Worked On Road Map | 0:15 |
 | 2021/03/31 | Level Designer design | 0:20 |
 | 2021/04/02 | Level Designer design | 2:00 |
-|  | **Total** | **4:20** |
+| 2021/04/02 | Worked on Documentation | 1:30 |
+|  | **Total** | **4:50** |
