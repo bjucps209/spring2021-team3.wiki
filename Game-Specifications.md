@@ -70,23 +70,22 @@ Hard: 500
 
 The Designer will be a standalone application that can create and save levels, that can then be played in the game.
 
-## Menus
 
 ### Title Screen
 
-The main menu for the game where the player can navigate to help, about, or play the game.
+This is the first screen that is displayed. It will have a main menu where the player can navigate to Help to go to the Help screen and look at the instructions for the game, About, Highscores to look at the HighScore screen with the list of HighScores, or Play to start playing the game. 
 
 ### Help Screen
 
-Shows the controls for the game, and details of how it's played/scored.
+This screen will give the player step by step instructions to play the game. It shows the controls for the game, and details of how it's scored.
 
 ### About Screen
 
-shows credits for the game
+This screen gives credit to the programmers who worked on the games.
 
 ### HighScores
 
-Shows a list of the highest scores.
+This screen will display a list of the highest scores. 
 
 
 
