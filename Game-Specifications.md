@@ -25,11 +25,18 @@ By walking left and right, and jumping, the player will navigate through the map
  
 ### Player Health
 
-Dino will have health points depending on the difficulty of the game, if he runs into an enemy he will lose HP, if Dino loses all his HP he dies.
+Dino will have health points depending on the difficulty of the game, if he runs into an enemy he will lose `5 HP`, if Dino loses all his HP he dies.
 HP can be replenished by collecting items.
+
 ### Difficulty Level
 
-On `Easy` the player will start with `5 HP` 
+`Easy` the player will start with `20 HP` and will have 500 seconds to finish the level.
+
+`Medium` the player will start with `15 HP` and will have 400 seconds to finish the level.
+
+`Hard` the player will start with `10 HP` and will have 300 seconds to finish the level.
+
+
 ### Player Death
 
 If the player dies, the stage will restart and the player's score will be lost.
@@ -40,7 +47,7 @@ Dino can defeat an enemy by jumping on its head. Once an enemy is defeated it wi
 
 ### Game Controls
 
-Dino can move left, with the `A` key or right with the `D` key, or jump with the `W` key or `Space`. Once in the air, Dino will be pulled to the ground by gravity.
+Dino can move left, with the `A` key or right with the `D` key, or jump with the `W` or `Space` keys. Once in the air, Dino will be pulled to the ground by gravity.
 
 ### Cheat Mode
 In Cheat Mode the player will be invulnerable to enemy attacks, and time will be unlimited.
@@ -50,7 +57,12 @@ In Cheat Mode the player will be invulnerable to enemy attacks, and time will be
 Points are scored by defeating enemies, collecting items. Extra time will be rewarded based on how much time is left at level completion.
 defeating enemies will reward the player with `25` points, and collecting items will gain `10` points each. Every second remaining on the clock will reward the player with `1` point.
 
-`Score` = `Enemies Defeated` * `25` + `Items Collected` * `10` + `Time Remaining`
+`Score` = `Enemies Defeated` * `25` + `Items Collected` * `10` + `Time Remaining` + `difficultyBonus`
+
+difficultyBonus:
+Easy: 100
+Medium: 300
+Hard: 500
 
 ## Level Designer
 
