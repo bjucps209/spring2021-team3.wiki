@@ -1,5 +1,7 @@
 # High Score File Format
 A text file holds the list of high scores. The data values in the file appear in descending order (highest high score first).
+## Sample HighScore file
+* [HighScore File](https://github.com/bjucps209/spring2021-team3/blob/main/src/HighScoreFiles/HighScoresTestData.txt)
 
 # High Score Classes
 * [HighScore Class](https://github.com/bjucps209/spring2021-team3/blob/main/src/model/HighScore.java)
