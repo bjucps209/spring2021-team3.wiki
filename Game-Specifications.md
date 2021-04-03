@@ -83,7 +83,7 @@ This screen will give the player step by step instructions to play the game. It 
 
 This screen gives credit to the programmers who worked on the games.
 
-### HighScores
+### High Score Screen
 
 This screen will display a list of the highest scores. 
 
