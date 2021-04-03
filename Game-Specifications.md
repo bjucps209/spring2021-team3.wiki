@@ -8,7 +8,7 @@ The player will control Dino, the main character of the game.
 
 ![](https://github.com/bjucps209/spring2021-team3/blob/main/src/assets/images/player/player-standing-right-1.png)
 
-The Map will be built out of blocks
+The Map will be built out of blocks that look like this:
 
 ![](https://github.com/bjucps209/spring2021-team3/blob/main/src/assets/images/world/ground-2.png)
 
