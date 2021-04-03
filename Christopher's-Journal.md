@@ -8,4 +8,5 @@
 | 2021/03/31 | Level Designer design | 0:20 |
 | 2021/04/02 | Level Designer design | 2:00 |
 | 2021/04/02 | Worked on Documentation | 1:30 |
-|  | **Total** | **4:50** |
+| 2021/04/03 | Created Unit Tests | 1:00 |
+|  | **Total** | **5:50** |
