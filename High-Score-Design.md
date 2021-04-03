@@ -1,6 +1,16 @@
 ## High Score File Format
 A text file holds the list of high scores. The data values in the file appear in descending order (highest high score first).
 
+# High Score Classes
+* [HighScore Class](https://github.com/bjucps209/spring2021-team3/blob/main/src/model/HighScore.java)
+* [Score Class](https://github.com/bjucps209/spring2021-team3/blob/main/src/model/Score.java)
+* [Difficulty Type (enum)](https://github.com/bjucps209/spring2021-team3/blob/main/src/model/DifficultyType.java)
+
+# Unit Tests
+* [HighScore Unit Tests](https://github.com/bjucps209/spring2021-team3/blob/main/src/HighScoreTest.java)
+* [Score Unit Tests](https://github.com/bjucps209/spring2021-team3/blob/main/src/ScoreTest.java)
+* [Unit Test Utility](https://github.com/bjucps209/spring2021-team3/blob/main/src/UnitTestUtil.java)
+
 ## Design Review
 Date: Time: Reviewer:
 
