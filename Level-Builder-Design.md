@@ -1,5 +1,7 @@
 ## Overview
-
+The Level builder will be a GUI application to create a level.
+Levels will be designed through a drag and drop interface. 
+The level creator will be able to save a level that can then be played by the game.
 
 ## File Format
 
