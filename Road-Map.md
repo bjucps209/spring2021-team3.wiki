@@ -11,7 +11,7 @@
 
 | Project Feature | Type | Developer | Status |
 | --- | --- | ----| ---:|
-| Class Diagram | Required | | |
+| Class Diagrams | Required | | |
 
 
 ## Alpha: Saturday April 10
