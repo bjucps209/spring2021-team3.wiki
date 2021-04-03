@@ -12,7 +12,9 @@ The Map will be built out of blocks laid out in a grid pattern.
 
 ![](https://github.com/bjucps209/spring2021-team3/blob/main/src/assets/images/world/ground-2.png)
 
+Mushrooms will be items that can be collected to gain `HP` and give points
 
+![](https://github.com/bjucps209/spring2021-team3/blob/main/src/assets/images/world/mushroom-1.png)
 
 ## Story
 
