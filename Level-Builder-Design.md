@@ -54,7 +54,7 @@ numberOfSurfaces (int)
 ## Design Peer Review
 * Date: 4/3/21
 * Time 5:20
-* Reviewer: Reshi
+* Reviewer: Reshi Pasupuleti
 
 ### Recommended Revisions
 | Revision | Status |
