@@ -6,4 +6,5 @@
 | 2021/03/29 | Meeting to discuss team member roles | 0:20 |
 | 2021/03/31 | Studied and worked on Design and Road Map | 0:40 |
 | 2021/04/1 | Worked on Design, classes and methods for list of high scores and each score| 3:15 |
-|  | **Total** | **5:30** |
+| 2021/04/1 | Worked on High Score Design wiki, unit tests for HighScore and Score class | 3:00 |
+|  | **Total** | **8:30** |
