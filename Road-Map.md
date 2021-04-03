@@ -18,29 +18,29 @@
 
 | Project Management | Type | Developer | Status |
 | --- | --- | ----| ---:|
-| Alpha Push | Required | | |
-| Journals | Required | All| |
-| Update Road Map | Required | | |
-| Update README | Required | | |
+| Alpha Push | Required | Luke | Not Started |
+| Journals | Required | All| Not Started |
+| Update Road Map | Required | Christopher |  Not Started |
+| Update README | Required | | Not Started |
 
 | Project Feature | Type | Developer | Status |
 | --- | --- | --- | ---: |
-| Basic Game Logic | B-level |  | |
+| Basic Game Logic | B-level | Luke  | Not Started |
 | Main Menu (High Score, Help, Title, About) | B-Level | | |
-| Serialization/De-serialization| B-level | | |
-| Basic Level Designer | Required | Zuehlk | | |
+| Serialization/De-serialization| B-level | Rebecca | |
+| Basic Level Designer | Required | Christopher | | |
 |Title Screen|Required|Reshi|Not Started|  
 |HighScores Load/Save|Required|Reshi|Not Started|
 | Sound Effects | B-level | | |
 | Basic Enemies | B-level | |
 | Basic Obstacles | B-level | |
-| Cheat Mode | B-Level | | |
+| Cheat Mode | B-Level | Luke | |
 | Save/Load Working | B-Level | |
 | 1 working lvl | B-level| | |
 | Player Health | B-Level | | |
 | Easy Difficulty | B-level | |
 | Coins | A-level | | |
-| WorldBuilder save/load | B-level | | |
+| WorldBuilder save/load | B-level | Christopher | |
 | Scoring System | B-level | | |
 
 
@@ -51,17 +51,17 @@
 | --- | --- | ----| ---:|
 | Alpha Push | Required | | |
 | Journals | Required | All| |
-| Update Road Map | Required | | |
+| Update Road Map | Required | Christopher | |
 | Update README | Required | | |
 
 | Project Feature | Type | Developer | Status |
 | --- | --- | --- | ---: |
-| Medium/Hard difficulty | B-level | | |
-| Side_scrolling | A-Level | | |
-| Power-ups | A-Level | | |
-| Flying Enemies | A-Level | | |
-| Jumping Enemies | A-Level| | 
-| Additional built-in levels | A-Level | | |
+| Medium/Hard difficulty | B-level | Luke | Not Started |
+| Side_scrolling | A-Level | Luke | Not Started |
+| Power-ups | A-Level | | Not Started |
+| Flying Enemies | A-Level | | Not Started |
+| Jumping Enemies | A-Level| |Not Started| 
+| Additional built-in levels | A-Level | Christopher | Not Started |
 |Help Screen|Required|Reshi|Not Started|
 |About Screen|Required|Reshi|Not Started|
 |Qualifying Highscores|Required|Reshi|Not Started|
