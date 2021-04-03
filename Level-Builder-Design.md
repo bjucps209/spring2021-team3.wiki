@@ -46,7 +46,7 @@ numberOfSurfaces (int)
 
 * [Level Designer Model](https://github.com/bjucps209/spring2021-team3/blob/main/src/model/LevelDesigner.java)
 
-* [level class with save/load](https://github.com/bjucps209/spring2021-team3/blob/main/src/model/Level.java)
+* [Level class with save/load](https://github.com/bjucps209/spring2021-team3/blob/main/src/model/Level.java)
 
 * [Level Unit Test](https://github.com/bjucps209/spring2021-team3/blob/main/src/model/LevelTest.java)
 
