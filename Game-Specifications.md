@@ -4,6 +4,11 @@ This document contains the specifications of our Dino Adventure Game.
 
 ## Characters and Objects
 
+The player will control Dino, the main character of the game.
+
+![](https://github.com/bjucps209/spring2021-team3/blob/main/src/assets/images/player/player-standing-right-1.png)
+
+
 
 ## Story
 
@@ -33,9 +38,10 @@ In Cheat Mode the player will be invulnerable to enemy attacks, and time will be
 
 ## Scoring
 
-Points are scored by defeating enemies, collecting items. Extra time will be rewarded based on how much time is left on level completion.
-defeating enemies will reward the player with 25 points, and collecting items will gain 10 points each. Every second remaining on the clock will reward the player with 1 point.
-Score = (Enemies Defeated) * 25 + (Items Collected) * 10 + (Time Remaining)
+Points are scored by defeating enemies, collecting items. Extra time will be rewarded based on how much time is left at level completion.
+defeating enemies will reward the player with `25` points, and collecting items will gain `10` points each. Every second remaining on the clock will reward the player with `1` point.
+
+`Score` = `Enemies Defeated` * `25` + `Items Collected` * `10` + `Time Remaining`
 
 ## Level Designer
 
