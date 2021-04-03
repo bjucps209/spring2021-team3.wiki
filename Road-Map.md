@@ -12,6 +12,9 @@
 | Project Feature | Type | Developer | Status |
 | --- | --- | ----| ---:|
 | Class Diagrams | Required | | |
+| High Score Design | | |
+| Level Builder Design | | |
+| Serialization Design | | |
 
 
 ## Alpha: Saturday April 10
