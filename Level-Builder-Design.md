@@ -26,6 +26,9 @@ numberOfEntities (int)
    Ycoardinate (int)
    width (int)
    height (int)
+   weight (double)
+   xVelocity (double)
+   yVelocity (double)
 ```
 
 The third section will hold the obstacles 
