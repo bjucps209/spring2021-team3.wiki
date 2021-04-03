@@ -72,11 +72,19 @@ The Designer will be a standalone application that can create and save levels, t
 
 ### Title Screen
 
+The main menu for the game where the player can navigate to help, about, or play the game.
+
 ### Help Screen
+
+Shows the controls for the game, and details of how it's played/scored.
 
 ### About Screen
 
 shows credits for the game
+
+### HighScores
+
+Shows a list of the highest scores.
 
 
 
