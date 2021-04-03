@@ -22,12 +22,14 @@ The main character is a cute dinosaur that is trying to find his way home. Guide
 
 By walking left and right, and jumping, the player will navigate through the map, attacking enemies, navigating obstacles until the player gets to the end of the level. Once at the end of the level, the game will end and the score will be calculated.
 
-### Level Design 
+ 
 ### Player Health
 
-Dino will have 3 health points, if he runs into an enemy he will lose an HP, if Dino loses all his HP he dies.
+Dino will have health points depending on the difficulty of the game, if he runs into an enemy he will lose HP, if Dino loses all his HP he dies.
 HP can be replenished by collecting items.
+### Difficulty Level
 
+On `Easy` the player will start with `5 HP` 
 ### Player Death
 
 If the player dies, the stage will restart and the player's score will be lost.
