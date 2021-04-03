@@ -8,6 +8,8 @@ The player will control Dino, the main character of the game.
 
 ![](https://github.com/bjucps209/spring2021-team3/blob/main/src/assets/images/player/player-standing-right-1.png)
 
+The Map will be built out of blocks 
+
 
 
 ## Story
@@ -45,6 +47,8 @@ defeating enemies will reward the player with `25` points, and collecting items 
 
 ## Level Designer
 
+The Designer will be a standalone application that can create and save levels, that can then be played in the game.
+
 ## Menus
 
 ### Title Screen
@@ -52,6 +56,8 @@ defeating enemies will reward the player with `25` points, and collecting items 
 ### Help Screen
 
 ### About Screen
+
+shows credits for the game
 
 
 
