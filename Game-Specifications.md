@@ -8,7 +8,9 @@ The player will control Dino, the main character of the game.
 
 ![](https://github.com/bjucps209/spring2021-team3/blob/main/src/assets/images/player/player-standing-right-1.png)
 
-The Map will be built out of blocks 
+The Map will be built out of blocks
+
+![](https://github.com/bjucps209/spring2021-team3/blob/main/src/assets/images/world/ground-2.png)
 
 
 
@@ -17,6 +19,9 @@ The Map will be built out of blocks
 The main character is a cute dinosaur that is trying to find his way home. Guide Dino through the stage and find his way back home. Be careful, the path will be torturous, filled with obstacles and dangerous enemies! 
 
 ## Gameplay
+
+By walking left and right, and jumping, the player will navigate through the map, attacking enemies, navigating obstacles until the player gets to the end of the level. Once at the end of the level, the game will end and the score will be calculated.
+
 ### Level Design 
 ### Player Health
 
