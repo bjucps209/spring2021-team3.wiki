@@ -12,9 +12,9 @@
 | Project Feature | Type | Developer | Status |
 | --- | --- | ----| ---:|
 | Class Diagrams | Required | | |
-| High Score Design | | |
-| Level Builder Design | | |
-| Serialization Design | | |
+| High Score Design | Required |Reshi|
+| Level Builder Design |Required |Christopher |
+| Serialization Design |Required |Rebecca |
 
 
 ## Alpha: Saturday April 10
