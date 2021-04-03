@@ -16,6 +16,9 @@
 
 * [Road Map](https://github.com/bjucps209/spring2021-team3/wiki/Road-Map)
 
+## Assets
+
+* [Assets Documentation](https://github.com/bjucps209/spring2021-team3/tree/main/src/assets/images)
 
 ## Development
 
