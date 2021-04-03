@@ -5,7 +5,7 @@ The level creator will be able to save a level that can then be played by the ga
 
 ## File Format
 
-The file format of the saved level will be a modified UTF-8 binary file.
+The file format of the saved level will be a modified UTF-8 binary file with three sections.
 The first section of the file will be:
 
 ```
