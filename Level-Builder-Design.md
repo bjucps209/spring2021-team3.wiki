@@ -3,10 +3,12 @@ The Level builder will be a GUI application to create a level.
 Levels will be designed through a drag and drop interface. 
 The level creator will be able to save a level that can then be played by the game.
 
+The Level builder will be able to create a new level and choose its size and difficulty. Then blocks can be placed down to make the map. Items and enemies will also be placed on the map.
+
 ## File Format
 
 The file format of the saved level will be a modified UTF-8 binary file with three sections.
-The first section of the file will be:
+The first section of the file will hold details for the level:
 
 ```
 difficulty (String)
