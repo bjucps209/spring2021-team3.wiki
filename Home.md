@@ -28,7 +28,7 @@
 
 * [Luke's Journal](https://github.com/bjucps209/spring2021-team3/wiki/Luke's-Journal)
 
-* [Rashi's Journal](https://github.com/bjucps209/spring2021-team3/wiki/Reshi's-Journal)
+* [Reshi's Journal](https://github.com/bjucps209/spring2021-team3/wiki/Reshi's-Journal)
 
 * [Rebecca's Journal](https://github.com/bjucps209/spring2021-team3/wiki/Rebecca's-Journal)
 
