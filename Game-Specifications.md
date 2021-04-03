@@ -4,21 +4,38 @@ This document contains the specifications of our Dino Adventure Game.
 
 ## Characters and Objects
 
+
 ## Story
 
-## Gameplay
+The main character is a cute dinosaur that is trying to find his way home. Guide Dino through the stage and find his way back home. Be careful, the path will be torturous, filled with obstacles and dangerous enemies! 
 
+## Gameplay
+### Level Design 
 ### Player Health
 
-### Level Design 
+Dino will have 3 health points, if he runs into an enemy he will lose an HP, if Dino loses all his HP he dies.
+HP can be replenished by collecting items.
 
 ### Player Death
 
+If the player dies, the stage will restart and the player's score will be lost.
+
 ### Enemy Death
+
+Dino can defeat an enemy by jumping on its head. Once an enemy is defeated it will be removed from the world, and the player will gain points.
 
 ### Game Controls
 
+Dino can move left, with the `A` key or right with the `D` key, or jump with the `W` key or `Space`. Once in the air, Dino will be pulled to the ground by gravity.
+
+### Cheat Mode
+In Cheat Mode the player will be invulnerable to enemy attacks, and time will be unlimited.
+
 ## Scoring
+
+Points are scored by defeating enemies, collecting items. Extra time will be rewarded based on how much time is left on level completion.
+defeating enemies will reward the player with 25 points, and collecting items will gain 10 points each. Every second remaining on the clock will reward the player with 1 point.
+Score = (Enemies Defeated) * 25 + (Items Collected) * 10 + (Time Remaining)
 
 ## Level Designer
 
