@@ -1,6 +1,7 @@
 # Serialization Design
 ## Logic for Save and Load
-I am going to create a binary file to save each variable in the game model. There will be a save and load method in the model class. Both methods will take the String name of the binary file for its parameters. 
+I am going to create a binary file to save each variable in the game model. There will be a save and load method in the model class. Both methods will take the String name of the binary file for its parameters. To save and load all the enemies, the number of enemies will be saved with all the enemies and the load method will then loop through the deserialize method for all enemies.
+
 
 In the save method, I use DataInputStream to write things to the file passed in by the parameters. I will start by writing the values of simple variables like the game clock and points. Then the method will use the serialize method of the player, enemies, and other game objects that have their own classes for the other objects in the game. The parameters of the serialize methods will take the instance of DataInputReader that the save method is using. 
 
@@ -27,10 +28,8 @@ The load method will use DataOutputStream to read the binary file and set the mo
 
 ## Design Review
 
-4/3/2021
+4/3/2021 at 5:15
 
-Luke Darling reviewed my serialization.
-
-He questioned how I am saving the enemies. I plan to save the number and loop it through the file that many times so each enemy is saved.
+reviewed by Luke Darling
 
 There was nothing he said to change, but I feel like there more to add to the unit test when more is added to the model to the model.
