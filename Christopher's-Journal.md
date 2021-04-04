@@ -9,4 +9,6 @@
 | 2021/04/02 | Level Designer design | 2:00 |
 | 2021/04/02 | Worked on Documentation | 1:30 |
 | 2021/04/03 | Created Unit Tests | 1:00 |
-|  | **Total** | **5:50** |
+| 2021/04/03 | Design Meeting | 1:00 |
+
+|  | **Total** | **6:50** |
