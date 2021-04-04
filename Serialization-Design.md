@@ -32,4 +32,4 @@ The load method will use DataOutputStream to read the binary file and set the mo
 
 reviewed by Luke Darling
 
-There was nothing he said to change, but I feel like there more to add to the unit test when more is added to the model to the model.
+There was nothing he said to change, but I feel like there more to add to the unit test when more is added to the model.
