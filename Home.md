@@ -8,9 +8,9 @@
 
 * [Screenshots](https://github.com/bjucps209/spring2021-team3/wiki/Screenshots)
 
-## Design
+## Design Documents
 
-* [Design](https://github.com/bjucps209/spring2021-team3/wiki/Design)
+* [Design Documents](https://github.com/bjucps209/spring2021-team3/wiki/Design)
 
 * [Game Specification](https://github.com/bjucps209/spring2021-team3/wiki/Game-Specifications)
 
