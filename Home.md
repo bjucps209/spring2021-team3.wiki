@@ -1,5 +1,7 @@
 # Project overview
 
+# Dino Adventure
+
 ## Game
 
 * [Project Proposal](https://github.com/bjucps209/spring2021-team3/wiki/Project-Proposal) 
