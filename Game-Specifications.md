@@ -62,9 +62,9 @@ defeating enemies will reward the player with `25` points, and collecting items 
 `Score` = `Enemies Defeated` * `25` + `Items Collected` * `10` + `Time Remaining` + `difficultyBonus`
 
 difficultyBonus:
-Easy: 100
-Medium: 300
-Hard: 500
+`Easy: 100`
+`Medium: 300`
+`Hard: 500`
 
 ## Level Designer
 
