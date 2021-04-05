@@ -9,9 +9,9 @@ The load method will use DataOutputStream to read the binary file and set the mo
 
 ## Save File Format
 * time
-* level
-* other game properties 
-* players (position, score, state, )
+* level save current level
+* other game properties (?)
+* players (position, score, state, health)
 * enemies (position, type, state, direction)
 * any other game properties that have their own class.
 
