@@ -65,8 +65,7 @@
 | Flying Enemies | A-Level | | Not Started |
 | Jumping Enemies | A-Level| |Not Started| 
 | Additional built-in levels | A-Level | Christopher | Not Started |
-|Help Screen|Required|Reshi|Not Started|
-|About Screen|Required|Reshi|Not Started|
+|Highscores screen|Required|Reshi|Not Started|
 |Qualifying Highscores|Required|Reshi|Not Started|
 
 
@@ -86,7 +85,8 @@
 | Moving Clouds/Scenery | Bonus | | |
 | Boss Battle | Bonus | | |
 | Infinite Mode | Bonus | | |
-|Highscores screen|Required|Reshi|Not Started|
+|Help Screen|Required|Reshi|Not Started|
+|About Screen|Required|Reshi|Not Started|
 |New Highscore congratulations screen|Not required|Reshi|Not Started|
 
 
