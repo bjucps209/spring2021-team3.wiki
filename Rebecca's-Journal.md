@@ -7,4 +7,5 @@
 |2021/04/01 | Serialization Design | 1:00 |
 | 2021/04/02 | Serialization Design | 1:30 | 
 |2021/04/03| Working on Design/Peer reviews/checking serialization|2:30|
-|  | **Total** | **7:45** |
+|2021/04/05|Serialization Test/ more disign | 0:30|
+|  | **Total** | **8:15** |
