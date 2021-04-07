@@ -45,11 +45,11 @@ numberOfSurfaces (int)
 ```
 ## Source Code Links
 
-* [Level Designer Model](https://github.com/bjucps209/spring2021-team3/blob/main/src/model/LevelDesigner.java)
+* [Level Designer Model](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/model/LevelDesigner.java)
 
-* [Level class with save/load](https://github.com/bjucps209/spring2021-team3/blob/main/src/model/Level.java)
+* [Level class with save/load](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/model/Level.java)
 
-* [Level Unit Test](https://github.com/bjucps209/spring2021-team3/blob/main/src/model/LevelTest.java)
+* [Level Unit Test](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/model/LevelTest.java)
 
 ## Design Peer Review
 * Date: 4/3/21
