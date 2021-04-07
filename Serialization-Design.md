@@ -8,9 +8,6 @@ In the save method, I use DataInputStream to write things to the file passed in 
 The load method will use DataOutputStream to read the binary file and set the model’s objects to the values saved objects in the file. This method will use the deserialize methods of the game model objects to read the different types of objects. 
 
 ## Save File Format
-* time
-* level save current level
-* other game properties (?)
 first, save player 
 * direction as an int 0 for left and 1 for right
 * player state as int (Standing = 0, Running = 1, Jumping = 2, Dying = 3, and Dead = 4)
