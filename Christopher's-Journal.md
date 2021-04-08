@@ -10,5 +10,6 @@
 | 2021/04/02 | Worked on Documentation | 1:30 |
 | 2021/04/03 | Created Unit Tests | 1:00 |
 | 2021/04/03 | Design Meeting | 1:00 |
-| 2021/04/06 | worked on saving system for | 0:30 |
-|  | **Total** | **7:20** |
+| 2021/04/06 | worked on saving system for level | 0:30 |
+| 2021/04/07 | implemented load system for level | 1:20 |
+|  | **Total** | **8:40** |
