@@ -16,6 +16,8 @@ first, save player
 
 The level is currently being saved on another file.
 
+Save the difficulty type
+
 ## Documents with Serialization Logic
 
 * [save and load methods](https://github.com/bjucps209/spring2021-team3/blob/main/src/model/Game.java)
