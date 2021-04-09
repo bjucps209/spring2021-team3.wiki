@@ -32,8 +32,8 @@
 | Main Menu (High Score, Help, Title, About) | B-Level | | |
 | Serialization/De-serialization| B-level | Rebecca | |
 | Basic Level Designer | Required | Christopher | | |
-| Title Screen | Required |Reshi | Not Started |  
-| HighScores Load/Save| Required| Reshi| In Progress |
+| Title Screen | Required |Reshi | In Progress |  
+| HighScores Load/Save| Required| Reshi| Complete |
 | Sound Effects | B-level | | Moved to beta |
 | Basic Enemies | B-level | |
 | Basic Obstacles | B-level | |
