@@ -6,15 +6,15 @@ This document contains the specifications of our Dino Adventure Game.
 
 The player will control Dino, the main character of the game.
 
-![](https://github.com/bjucps209/spring2021-team3/blob/main/src/assets/images/player/player-standing-right-1.png)
+![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/player/player-standing-right-1.png)
 
 The Map will be built out of blocks laid out in a grid pattern.
 
-![](https://github.com/bjucps209/spring2021-team3/blob/main/src/assets/images/world/ground-2.png)
+![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/world/ground-2.png)
 
 Mushrooms will be items that can be collected to gain `5 HP` and give points.
 
-![](https://github.com/bjucps209/spring2021-team3/blob/main/src/assets/images/world/mushroom-1.png)
+![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/world/mushroom-1.png)
 
 ## Story
 
