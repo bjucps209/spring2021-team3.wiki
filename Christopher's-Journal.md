@@ -12,4 +12,5 @@
 | 2021/04/03 | Design Meeting | 1:00 |
 | 2021/04/06 | worked on saving system for level | 0:30 |
 | 2021/04/07 | implemented load system for level | 1:20 |
-|  | **Total** | **8:40** |
+| 2021/04/08 | worked more on load / save for level | 0:40 |
+|  | **Total** | **9:20** |
