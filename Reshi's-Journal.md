@@ -12,4 +12,4 @@
 | 2021/04/8 |Highscore class and Score class method implementations and debugging unit tests for these methods| 1:00 |
 | 2021/04/9 |Meeting with Luke to go over fxml for screens, Debugging unit tests for Highscore class and Score class methods| 2:00 |
 
-|  | **Total** | **13:30** |
+| **Total** | **13:30** |
