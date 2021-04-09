@@ -11,7 +11,7 @@
 
 | Project Feature | Type | Developer | Status |
 | --- | --- | ----| ---:|
-| Class Diagrams | Required | | |
+| Class Diagrams | Required | Luke | |
 | High Score Design | Required |Reshi|
 | Level Builder Design |Required |Christopher |
 | Serialization Design |Required |Rebecca |
@@ -32,18 +32,18 @@
 | Main Menu (High Score, Help, Title, About) | B-Level | | |
 | Serialization/De-serialization| B-level | Rebecca | |
 | Basic Level Designer | Required | Christopher | | |
-|Title Screen|Required|Reshi|Not Started|  
-|HighScores Load/Save|Required|Reshi|Not Started|
-| Sound Effects | B-level | | |
+| Title Screen | Required |Reshi | Not Started |  
+| HighScores Load/Save| Required| Reshi| Not Started |
+| Sound Effects | B-level | | Moved to beta |
 | Basic Enemies | B-level | |
 | Basic Obstacles | B-level | |
 | Cheat Mode | B-Level | Luke | |
-| Save/Load Working | B-Level | Rebecca|Not Started|
+| Save/Load Working | B-Level | Rebecca| Not Started |
 | 1 working lvl | B-level| | |
 | Player Health | B-Level | | |
 | Easy Difficulty | B-level | |
 | Coins | A-level | | |
-| WorldBuilder save/load | B-level | Christopher | |
+| WorldBuilder save/load | B-level | Christopher | Started |
 | Scoring System | B-level | | |
 
 
