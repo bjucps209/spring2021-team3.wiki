@@ -37,7 +37,7 @@ The third section will hold the obstacles
 numberOfSurfaces (int)
 (for each surface)
    id (int)
-   surfaceType (String)
+   BlockTexture (String)
    Xcoordinate (int)
    Ycoordinate (int)
    width (int)
