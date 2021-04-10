@@ -30,20 +30,20 @@
 | --- | --- | --- | ---: |
 | Basic Game Logic | B-level | Luke  | Not Started |
 | Main Menu (High Score, Help, Title, About) | B-Level | | |
-| Serialization/De-serialization| B-level | Rebecca | |
+| Serialization/De-serialization| B-level | Rebecca | In Progress |
 | Basic Level Designer | Required | Christopher | Not started | 
 | Title Screen | Required |Reshi | In Progress |  
 | HighScores Load/Save| Required| Reshi| Complete |
 | Sound Effects | B-level | | Moved to beta |
 | Basic Enemies | B-level | |
-| Basic Obstacles | B-level | |
-| Cheat Mode | B-Level | Luke | |
+| Basic Obstacles | B-level | In Progress |
+| Cheat Mode | B-Level | Luke | Moved to beta |
 | Save/Load Working | B-Level | Rebecca| Not Started |
-| 1 working lvl | B-level| | |
-| Player Health | B-Level | | |
+| 1 working lvl | B-level| Luke | Started |
+| Player Health | B-Level | Luke | Started |
 | Easy Difficulty | B-level | |
-| Coins | A-level | | |
-| WorldBuilder save/load | B-level | Christopher | Started |
+| Coins | A-level | | Moved to Beta|
+| WorldBuilder save/load | B-level | Christopher | In progress |
 | Scoring System | B-level | | |
 
 
@@ -67,6 +67,7 @@
 | Additional built-in levels | A-Level | Christopher | Not Started |
 |Highscores screen|Required|Reshi|Not Started|
 |Qualifying Highscores|Required|Reshi|Not Started|
+| Cheat Mode | B-Level | Luke | |
 
 
 ## Release Candidate: Saturday April 24
