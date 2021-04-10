@@ -13,4 +13,5 @@
 | 2021/04/06 | worked on saving system for level | 0:30 |
 | 2021/04/07 | implemented load system for level | 1:20 |
 | 2021/04/08 | worked more on load / save for level | 0:40 |
-|  | **Total** | **9:20** |
+| 2021/04/09 | Made sure Level's load/save methods passed unite tests | 0:30 |
+|  | **Total** | **9:50** |
