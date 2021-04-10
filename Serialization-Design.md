@@ -20,13 +20,13 @@ Save the difficulty type
 
 ## Documents with Serialization Logic
 
-* [save and load methods](https://github.com/bjucps209/spring2021-team3/blob/main/src/model/Game.java)
+* [save and load methods](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/model/Game.java)
 
-* [Player serialize/ deserialize](https://github.com/bjucps209/spring2021-team3/blob/main/src/model/Player.java)
+* [Player serialize/ deserialize](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/model/Player.java)
 
-* [ Enemy serialize/ deserialize](https://github.com/bjucps209/spring2021-team3/blob/main/src/model/Enemy.java)
+* [Enemy serialize/ deserialize](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/model/Enemy.java)
 
-* [Serialization test](https://github.com/bjucps209/spring2021-team3/blob/main/src/model/SerializationTest.java)
+* [Serialization test](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/model/SerializationTest.java)
 
 ## Design Review
 
