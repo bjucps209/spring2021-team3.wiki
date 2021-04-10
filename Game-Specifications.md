@@ -16,6 +16,12 @@ Mushrooms will be items that can be collected to gain `5 HP` and give points.
 
 ![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/world/mushroom-1.png)
 
+There will be two types of power-ups. 
+
+One that makes the character move faster and jump higher.
+
+The other
+
 ## Story
 
 The main character is a cute dinosaur that is trying to find his way home. Guide Dino through the stage and find his way back home. Be careful, the path will be torturous, filled with obstacles and dangerous enemies! 
@@ -29,6 +35,10 @@ By walking left and right, and jumping, the player will navigate through the map
 
 Dino will have health points depending on the difficulty of the game, if he runs into an enemy he will lose `5 HP`, if Dino loses all his HP he dies.
 HP can be replenished by collecting items.
+
+### Enemy Collison
+
+If the player touches the enemy on the top, the enemy will be defeated, if the player touches the enemy on either side, the player will lose `HP` and bounce off the enemy/
 
 ### Difficulty Level
 
