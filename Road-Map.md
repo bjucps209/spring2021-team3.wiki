@@ -31,7 +31,7 @@
 | Basic Game Logic | B-level | Luke  | Not Started |
 | Main Menu (High Score, Help, Title, About) | B-Level | | |
 | Serialization/De-serialization| B-level | Rebecca | |
-| Basic Level Designer | Required | Christopher | | |
+| Basic Level Designer | Required | Christopher | Not started | 
 | Title Screen | Required |Reshi | In Progress |  
 | HighScores Load/Save| Required| Reshi| Complete |
 | Sound Effects | B-level | | Moved to beta |
