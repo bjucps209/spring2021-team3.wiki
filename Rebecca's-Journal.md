@@ -10,4 +10,7 @@
 |2021/04/05|Serialization Test/ more disign | 0:30|
 |2021/04/06| more serialization|1:15|
 |2021/04/07|updated the serialization wiki page and understanding other things going on|0:40|
-|  | **Total** | **10:10** |
+|2021/04/08| Got some question answered with Dr. Schaub/ worked serialization| 1:45|
+|2021/04/09|Worked on serialization ran into problems but think I fixed it and got serialization test passing|8:00|
+|2021/04/10| updated serialization for changes made overnight and pushed my changes |1:00|
+|  | **Total** | **20:55** |
