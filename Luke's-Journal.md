@@ -6,4 +6,12 @@
 | 2021/04/01 | Creating initial object model | 4:00 |
 | 2021/04/03 | Working on object model | 3:00 |
 | 2021/04/03 | Team meeting/design review | 1:00 |
-|  | **Total** | **9:15** |
+| 2021/04/06 | Began GUI work/cleaning up from review | 0:45 |
+| 2021/04/07 | More GUI work | 2:00 |
+| 2021/04/08 | Began building physics engine | 2:00 |
+| 2021/04/09 | Prepared physics engine for actual usage | 2:00 |
+| 2021/04/09 | Wrote input handling/beginning game-play | 3:00 |
+| 2021/04/10 | Added play/pause functionality | 2:00 |
+| 2021/04/10 | Added WanderingEnemy and basic behavior | 3:00 |
+| 2021/04/10 | Fixing bugs | 2:00 |
+|  | **Total** | **26:00** |
