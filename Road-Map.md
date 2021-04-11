@@ -4,45 +4,45 @@
 | Project Management | Type | Developer | Status |
 | --- | --- | ----| ---:|
 | Road Map | Required | Zuehlke | |
-| Class Diagram | Required | Everyone | |
+| Class Diagram | Required | Luke | |
 | Game Specification | Required | Everyone | |
 | Individual Designs | Required | Each Person Gets One Documnent| |
 | Journals | Required | Everyone |  | 
 
 | Project Feature | Type | Developer | Status |
 | --- | --- | ----| ---:|
-| Class Diagrams | Required | Luke | |
-| High Score Design | Required |Reshi|
-| Level Builder Design |Required |Christopher |
-| Serialization Design |Required |Rebecca |
+| Model Design | Required | Luke | |
+| High Score Design | Required | Reshi |
+| Level Builder Design | Required | Christopher |
+| Serialization Design | Required | Rebecca |
 
 
 ## Alpha: Saturday April 10
 
 | Project Management | Type | Developer | Status |
 | --- | --- | ----| ---:|
-| Alpha Push | Required | Luke | Not Started |
-| Journals | Required | All| Not Started |
-| Update Road Map | Required | Christopher |  Not Started |
-| Update README | Required | | Not Started |
+| Alpha Push | Required | Luke | Complete |
+| Journals | Required | All | Complete |
+| Update Road Map | Required | Luke |  Complete |
+| Update README | Required | Christopher | Not Started |
 
 | Project Feature | Type | Developer | Status |
 | --- | --- | --- | ---: |
-| Basic Game Logic | B-level | Luke  | Not Started |
-| Main Menu (High Score, Help, Title, About) | B-Level | | |
+| Basic Game Logic | B-level | Luke  | Complete |
+| Main Menu (High Score, Help, Title, About) | B-Level | Reshi | In Progress |
 | Serialization/De-serialization| B-level | Rebecca | In Progress |
 | Basic Level Designer | Required | Christopher | Not started | 
-| Title Screen | Required |Reshi | Complete |  
-| HighScores Load/Save| Required| Reshi| Complete |
+| Title Screen | Required | Reshi | Complete |  
+| HighScores Load/Save | Required | Reshi | Complete |
 | Sound Effects | B-level | | Moved to beta |
-| Basic Enemies | B-level | |
+| Basic Enemies | B-level | In Progress |
 | Basic Obstacles | B-level | In Progress |
 | Cheat Mode | B-Level | Luke | Moved to beta |
-| Save/Load Working | B-Level | Rebecca| Not Started |
-| 1 working lvl | B-level| Luke | Started |
+| Save/Load Working | B-Level | Rebecca | Not Started |
+| 1 working lvl | B-level | Luke | Started |
 | Player Health | B-Level | Luke | Started |
 | Easy Difficulty | B-level | |
-| Coins | A-level | | Moved to Beta|
+| Coins | A-level | | Moved to Beta |
 | WorldBuilder save/load | B-level | Christopher | In progress |
 | Scoring System | B-level | | |
 
@@ -104,7 +104,7 @@
 ## Developer Ownership
 |Key Responsibility |Team Member|
 |-----------------|------------|
-|Game Play| Luke|
+| Game Play | Luke |
 |Serialization | Rebecca|
 |Level Builder| Christopher|
 |Auxiliary screens | Reshi|
