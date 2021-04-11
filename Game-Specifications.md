@@ -34,11 +34,11 @@ By walking left and right, and jumping, the player will navigate through the map
 ### Player Health
 
 Dino will have health points depending on the difficulty of the game, if he runs into an enemy he will lose `5 HP`, if Dino loses all his HP he dies.
-HP can be replenished by collecting items.
+HP can be replenished by collecting items. also if the player falls off the edge, Dino will lose `10 HP`.
 
 ### Enemy Collison
 
-If the player touches the enemy on the top, the enemy will be defeated, if the player touches the enemy on either side, the player will lose `HP` and bounce off the enemy/
+If the player touches the enemy on the top, the enemy will be defeated, if the player touches the enemy on either side, the player will lose `HP` and bounce off the enemy in the opposite direction.
 
 ### Difficulty Level
 
@@ -51,7 +51,7 @@ If the player touches the enemy on the top, the enemy will be defeated, if the p
 
 ### Player Death
 
-If the player dies, the stage will restart and the player's score will be lost.
+If the player runs out of `HP` the round will end, and a screen will pop up and ask the player to choose whether to go back to the main menu or restart the level.
 
 ### Enemy Death
 
