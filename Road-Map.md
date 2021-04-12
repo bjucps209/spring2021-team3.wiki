@@ -24,14 +24,14 @@
 | Alpha Push | Required | Luke | Complete |
 | Journals | Required | All | Complete |
 | Update Road Map | Required | Luke |  Complete |
-| Update README | Required | Christopher | Not Started |
+| Update README | Required | Christopher | Complete |
 
 | Project Feature | Type | Developer | Status |
 | --- | --- | --- | ---: |
 | Basic Game Logic | B-level | Luke  | Complete |
 | Main Menu (High Score, Help, Title, About) | B-Level | Reshi | In Progress |
 | Serialization/De-serialization| B-level | Rebecca | In Progress |
-| Basic Level Designer | Required | Christopher | Not started | 
+| Basic Level Designer | Required | Christopher | In Progress | 
 | Title Screen | Required | Reshi | Complete |  
 | HighScores Load/Save | Required | Reshi | Complete |
 | Sound Effects | B-level | | Moved to beta |
@@ -54,7 +54,7 @@
 | --- | --- | ----| ---:|
 | Alpha Push | Required | | |
 | Journals | Required | All| |
-| Update Road Map | Required | Christopher | |
+| Update Road Map | Required | Luke | |
 | Update README | Required | | |
 
 | Project Feature | Type | Developer | Status |
