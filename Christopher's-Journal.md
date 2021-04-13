@@ -15,4 +15,6 @@
 | 2021/04/08 | worked more on load / save for level | 0:40 |
 | 2021/04/09 | Made sure Level's load/save methods passed unite tests | 0:30 |
 | 2021/04/10 | Worked on level builder | 0:30 |
-|  | **Total** | **10:20** |
+| 2021/04/12 | Worked on level builder main FXML page | 2:00 |
+| 2021/04/13 | Worked on save/load system for level builder | 3:00 |
+|  | **Total** | **15:20** |
