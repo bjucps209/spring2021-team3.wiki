@@ -31,7 +31,7 @@
 | Basic Game Logic | B-level | Luke  | Complete |
 | Main Menu (High Score, Help, Title, About) | B-Level | Reshi | In Progress |
 | Serialization/De-serialization| B-level | Rebecca | In Progress |
-| Basic Level Designer | Required | Christopher | In Progress | 
+| Basic Level Designer | Required | Christopher | Complete | 
 | Title Screen | Required | Reshi | Complete |  
 | HighScores Load/Save | Required | Reshi | Complete |
 | Sound Effects | B-level | | Moved to beta |
@@ -43,7 +43,7 @@
 | Player Health | B-Level | Luke | Started |
 | Easy Difficulty | B-level | |
 | Coins | A-level | | Moved to Beta |
-| WorldBuilder save/load | B-level | Christopher | In progress |
+| WorldBuilder save/load | B-level | Christopher | Complete |
 | Scoring System | B-level | | |
 
 
