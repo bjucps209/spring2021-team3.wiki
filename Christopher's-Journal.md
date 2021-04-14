@@ -17,4 +17,5 @@
 | 2021/04/10 | Worked on level builder | 0:30 |
 | 2021/04/12 | Worked on level builder main FXML page | 2:00 |
 | 2021/04/13 | Worked on save/load system for level builder | 3:00 |
-|  | **Total** | **15:20** |
+| 2021/04/13 | Added funcanality to level builder | 3:00 |
+|  | **Total** | **17:20** |
