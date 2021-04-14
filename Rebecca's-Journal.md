@@ -13,4 +13,7 @@
 |2021/04/08| Got some question answered with Dr. Schaub/ worked serialization| 1:45|
 |2021/04/09|Worked on serialization ran into problems but think I fixed it and got serialization test passing|8:00|
 |2021/04/10| updated serialization for changes made overnight and pushed my changes |1:00|
-|  | **Total** | **20:55** |
+|2021/04/11| save and load in java fx |0:30|
+|2021/04/12| save and load in java fx |3:00|
+|2021/04/13|serialization|1:30|
+|  | **Total** | **25:55** |
