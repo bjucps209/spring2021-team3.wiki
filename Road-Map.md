@@ -35,8 +35,8 @@
 | Title Screen | Required | Reshi | Complete |  
 | HighScores Load/Save | Required | Reshi | Complete |
 | Sound Effects | B-level | | Moved to beta |
-| Basic Enemies | B-level | In Progress |
-| Basic Obstacles | B-level | In Progress |
+| Basic Enemies | B-level | Complete |
+| Basic Obstacles | B-level | Complete |
 | Cheat Mode | B-Level | Luke | Moved to beta |
 | Save/Load Working | B-Level | Rebecca | Not Started |
 | 1 working lvl | B-level | Luke | Started |
