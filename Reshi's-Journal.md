@@ -11,5 +11,6 @@
 | 2021/04/7 |Highscore class and Score class method implementations| 1:00 |
 | 2021/04/8 |Highscore class and Score class method implementations and debugging unit tests for these methods| 1:00 |
 | 2021/04/9 |Meeting with Luke to go over fxml for screens, Debugging unit tests for Highscore class and Score class methods, Title screen | 3:00 |
-| 2021/04/7 |Completed Title Screen, worked on Highscores screen back end| 3:30 |
+| 2021/04/10 |Completed Title Screen, worked on Highscores screen back end| 3:30 |
+| 2021/04/14 |Resolved conflicts, worked on Highscores screen| 2 |
 |  | **Total** | **18:00** |
