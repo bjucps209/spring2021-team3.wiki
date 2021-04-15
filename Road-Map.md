@@ -7,14 +7,14 @@
 | Class Diagram | Required | Luke | |
 | Game Specification | Required | Everyone | |
 | Individual Designs | Required | Each Person Gets One Documnent| |
-| Journals | Required | Everyone |  | 
+| Journals | Required | Everyone |  Complete | 
 
 | Project Feature | Type | Developer | Status |
 | --- | --- | ----| ---:|
 | Model Design | Required | Luke | |
-| High Score Design | Required | Reshi |
-| Level Builder Design | Required | Christopher |
-| Serialization Design | Required | Rebecca |
+| High Score Design | Required | Reshi | |
+| Level Builder Design | Required | Christopher | |
+| Serialization Design | Required | Rebecca | |
 
 
 ## Alpha: Saturday April 10
@@ -60,11 +60,13 @@
 | Project Feature | Type | Developer | Status |
 | --- | --- | --- | ---: |
 | Medium/Hard difficulty | B-level | Luke | Not Started |
-| Side_scrolling | A-Level | Luke | Not Started |
+| Side_scrolling | A-Level | Luke | In Progress |
+| Sound Effects | B-level | |  |
+| Coins | A-level | |  |
 | Power-ups | A-Level | | Not Started |
 | Flying Enemies | A-Level | | Not Started |
 | Jumping Enemies | A-Level| |Not Started| 
-| Additional built-in levels | A-Level | Christopher | Not Started |
+| Additional built-in levels | A-Level | Christopher | In Progress |
 | Highscores screen|Required|Reshi|In Progress|
 | Qualifying Highscores|Required|Reshi|Not Started|
 | Cheat Mode | B-Level | Luke | |
