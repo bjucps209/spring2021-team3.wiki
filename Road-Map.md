@@ -29,7 +29,7 @@
 | Project Feature | Type | Developer | Status |
 | --- | --- | --- | ---: |
 | Basic Game Logic | B-level | Luke  | Complete |
-| Main Menu (High Score, Help, Title, About) | B-Level | Reshi | In Progress |
+| Main Menu (High Score, Help, Title, About) | B-Level | Reshi | Complete |
 | Serialization/De-serialization| B-level | Rebecca | In Progress |
 | Basic Level Designer | Required | Christopher | Complete | 
 | Title Screen | Required | Reshi | Complete |  
