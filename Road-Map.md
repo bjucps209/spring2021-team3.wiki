@@ -67,8 +67,8 @@
 | Flying Enemies | A-Level | | Not Started |
 | Jumping Enemies | A-Level| |Not Started| 
 | Additional built-in levels | A-Level | Christopher | In Progress |
-| Highscores screen|Required|Reshi|In Progress|
-| Qualifying Highscores|Required|Reshi|Not Started|
+| Highscores screen|Required|Reshi|Complete|
+| Qualifying Highscores|Required|Reshi|In Progress|
 | Cheat Mode | B-Level | Luke | |
 
 
