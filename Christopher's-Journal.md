@@ -20,4 +20,5 @@
 | 2021/04/13 | Added funcanality to level builder | 3:00 |
 | 2021/04/13 | Added funcanality to level builder | 2:00 |
 | 2021/04/14 | Added ability to set size of level | 1:00 |
-|  | **Total** | **20:20** |
+| 2021/04/16 | Added spawn point to Level Maker  | 1:00 |
+|  | **Total** | **21:20** |
