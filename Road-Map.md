@@ -52,24 +52,24 @@
 
 | Project Management | Type | Developer | Status |
 | --- | --- | ----| ---:|
-| Alpha Push | Required | | |
-| Journals | Required | All| |
+| Alpha Push | Required | Luke |  |
+| Journals | Required | All | |
 | Update Road Map | Required | Luke | |
 | Update README | Required | | |
 
 | Project Feature | Type | Developer | Status |
 | --- | --- | --- | ---: |
-| Medium/Hard difficulty | B-level | Luke | Not Started |
-| Side_scrolling | A-Level | Luke | In Progress |
-| Sound Effects | B-level | |  |
-| Coins | A-level | |  |
-| Power-ups | A-Level | | Not Started |
+| Medium/Hard difficulty | B-level | Luke | Complete |
+| Side_scrolling | A-Level | Luke | Complete |
+| Sound Effects | B-level |  | In Progress |
+| Coins | A-level | Luke | Not Started |
+| Power-ups | A-Level | Luke | Not Started |
 | Flying Enemies | A-Level | | Not Started |
-| Jumping Enemies | A-Level| |Not Started| 
+| Jumping Enemies | A-Level| | Complete | 
 | Additional built-in levels | A-Level | Christopher | In Progress |
 | Highscores screen|Required|Reshi|Complete|
 | Qualifying Highscores|Required|Reshi|Complete|
-| Cheat Mode | B-Level | Luke | |
+| Cheat Mode | B-Level | Luke | Not Started |
 
 
 ## Release Candidate: Saturday April 24
