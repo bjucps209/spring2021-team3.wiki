@@ -68,7 +68,7 @@
 | Jumping Enemies | A-Level| |Not Started| 
 | Additional built-in levels | A-Level | Christopher | In Progress |
 | Highscores screen|Required|Reshi|Complete|
-| Qualifying Highscores|Required|Reshi|In Progress|
+| Qualifying Highscores|Required|Reshi|Complete|
 | Cheat Mode | B-Level | Luke | |
 
 
@@ -90,7 +90,7 @@
 | Infinite Mode | Bonus | | |
 |Help Screen|Required|Reshi|Not Started|
 |About Screen|Required|Reshi|Not Started|
-|New Highscore congratulations screen|Not required|Reshi|Not Started|
+|New Highscore congratulations screen|Not required|Reshi|In Progress|
 
 
 
