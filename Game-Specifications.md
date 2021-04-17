@@ -98,7 +98,7 @@ This screen gives credit to the programmers who worked on the games.
 This screen will display a list of the highest scores. 
 
 ### Assets
-Title screen music - “Summers-in-Quirkyville” by Eric Matyas [www.soundimage.org](www.soundimage.org)
+Title screen music - “Summers-in-Quirkyville” by Eric Matyas (www.soundimage.org)
 
 
 
