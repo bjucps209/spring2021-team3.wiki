@@ -39,7 +39,7 @@
 | Basic Obstacles | B-level | | Complete |
 | Cheat Mode | B-Level | Luke | Moved to beta |
 | Save/Load Working | B-Level | Rebecca | In Progress |
-| 1 working lvl | B-level | Luke | Started |
+| 1 working lvl | B-level | Christopher | Complete |
 | Player Health | B-Level | Luke | Started |
 | Easy Difficulty | B-level | |
 | Coins | A-level | | Moved to Beta |
@@ -66,7 +66,7 @@
 | Power-ups | A-Level | Luke | Not Started |
 | Following Enemies | A-Level | | Complete |
 | Jumping Enemies | A-Level| | Complete | 
-| Additional built-in levels | A-Level | Christopher | In Progress |
+| Additional built-in levels | A-Level | Christopher | Complete |
 | Highscores screen|Required|Reshi|Complete|
 | Qualifying Highscores|Required|Reshi|Complete|
 | Cheat Mode | B-Level | Luke | Not Started |
