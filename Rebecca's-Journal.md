@@ -16,4 +16,7 @@
 |2021/04/11| save and load in java fx |0:30|
 |2021/04/12| save and load in java fx |3:00|
 |2021/04/13|serialization|1:30|
-|  | **Total** | **25:55** |
+|2021/04/14| trying to figure out timer after loading| 2:00|
+|2021/04/15|loading time and getting sound effects| 3:00|
+|2021/04/16|trying to figure out timer and sound effects|5:00|
+|  | **Total** | **35:55** |
