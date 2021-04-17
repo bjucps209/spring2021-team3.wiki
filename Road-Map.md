@@ -54,17 +54,17 @@
 | --- | --- | ----| ---:|
 | Alpha Push | Required | Luke |  |
 | Journals | Required | All | |
-| Update Road Map | Required | Luke | |
+| Update Road Map | Required | All | |
 | Update README | Required | | |
 
 | Project Feature | Type | Developer | Status |
 | --- | --- | --- | ---: |
 | Medium/Hard difficulty | B-level | Luke | Complete |
-| Side_scrolling | A-Level | Luke | Complete |
+| Side-scrolling | A-Level | Luke | Complete |
 | Sound Effects | B-level |  | In Progress |
-| Coins | A-level | Luke | Not Started |
+| Coins | A-level | Luke | Complete |
 | Power-ups | A-Level | Luke | Not Started |
-| Flying Enemies | A-Level | | Not Started |
+| Following Enemies | A-Level | | Complete |
 | Jumping Enemies | A-Level| | Complete | 
 | Additional built-in levels | A-Level | Christopher | In Progress |
 | Highscores screen|Required|Reshi|Complete|
