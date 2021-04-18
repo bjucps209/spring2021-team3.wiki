@@ -14,4 +14,9 @@
 | 2021/04/10 | Added play/pause functionality | 2:00 |
 | 2021/04/10 | Added WanderingEnemy and basic behavior | 3:00 |
 | 2021/04/10 | Fixing bugs | 2:00 |
-|  | **Total** | **26:00** |
+| 2021/04/11 | Working on Enemies | 2:00 |
+| 2021/04/12 | Cleaning code up | 0:45 |
+| 2021/04/14 | Adding side-scrolling and parallax background | 2:15 |
+| 2021/04/16 | Fixing bugs | 1:30 |
+| 2021/04/17 | Code cleanup, adding goals, and adding Collectables | 4:15 |
+|  | **Total** | **36:45** |
