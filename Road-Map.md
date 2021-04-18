@@ -52,10 +52,10 @@
 
 | Project Management | Type | Developer | Status |
 | --- | --- | ----| ---:|
-| Alpha Push | Required | Luke |  |
-| Journals | Required | All | |
-| Update Road Map | Required | All | |
-| Update README | Required | | |
+| Alpha Push | Required | Luke | Complete |
+| Journals | Required | All | Complete |
+| Update Road Map | Required | All | Complete |
+| Update README | Required | | Complete |
 
 | Project Feature | Type | Developer | Status |
 | --- | --- | --- | ---: |
@@ -63,13 +63,13 @@
 | Side-scrolling | A-Level | Luke | Complete |
 | Sound Effects | B-level |  | In Progress |
 | Coins | A-level | Luke | Complete |
-| Power-ups | A-Level | Luke | Not Started |
+| Power-ups | A-Level | Luke | Complete |
 | Following Enemies | A-Level | | Complete |
 | Jumping Enemies | A-Level| | Complete | 
 | Additional built-in levels | A-Level | Christopher | Complete |
 | Highscores screen|Required|Reshi|Complete|
 | Qualifying Highscores|Required|Reshi|Complete|
-| Cheat Mode | B-Level | Luke | Not Started |
+| Cheat Mode | B-Level | Luke | Moved to Release Candidate |
 
 
 ## Release Candidate: Saturday April 24
@@ -84,13 +84,14 @@
 | Project Feature | Type | Developer | Status |
 | --- | --- | --- | ---: |
 | Schaub Mode | Bonus | | |
-| Moving Platfroms | Bonus | | |
-| Moving Clouds/Scenery | Bonus | | |
+| Moving Platfroms | Bonus | Luke | Not Started |
+| Moving Clouds/Scenery | Bonus | Luke | Not Started |
 | Boss Battle | Bonus | | |
-| Infinite Mode | Bonus | | |
+| Infinite Mode | Bonus | Luke | Not Started |
 |Help Screen|Required|Reshi|Not Started|
 |About Screen|Required|Reshi|Not Started|
 |New Highscore congratulations screen|Not required|Reshi|In Progress|
+| Cheat Mode | B-Level | Luke | Not Started |
 
 
 
