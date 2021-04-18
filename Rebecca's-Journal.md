@@ -7,7 +7,7 @@
 |2021/04/01 | Serialization Design | 1:00 |
 | 2021/04/02 | Serialization Design | 1:30 | 
 |2021/04/03| Working on Design/Peer reviews/checking serialization|2:30|
-|2021/04/05|Serialization Test/ more disign | 0:30|
+|2021/04/05|Serialization Test/ more design | 0:30|
 |2021/04/06| more serialization|1:15|
 |2021/04/07|updated the serialization wiki page and understanding other things going on|0:40|
 |2021/04/08| Got some question answered with Dr. Schaub/ worked serialization| 1:45|
@@ -19,4 +19,5 @@
 |2021/04/14| trying to figure out timer after loading| 2:00|
 |2021/04/15|loading time and getting sound effects| 3:00|
 |2021/04/16|trying to figure out timer and sound effects|5:00|
-|  | **Total** | **35:55** |
+|2021/04/17| tried to fix some problems |3:00|
+|  | **Total** | **38:55** |
