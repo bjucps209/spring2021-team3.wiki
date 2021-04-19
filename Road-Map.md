@@ -86,8 +86,8 @@
 | Sound Effects | B-level |  | In Progress |
 | Schaub Mode | Bonus | | |
 | Moving Platfroms | Bonus | Luke | Not Started |
-| Collectables in level builder| Christopher | |
-| Finalize 3 levels | Christopher | |
+| Collectables in level builder| Bonus | Christopher | |
+| Finalize 3 levels | A-level | Christopher | |
 | Moving Clouds/Scenery | Bonus | Luke | Not Started |
 | Boss Battle | Bonus | | |
 | Infinite Mode | Bonus | Luke | Not Started |
@@ -106,7 +106,7 @@
 | Update Road Map | Required | | |
 | Update README | Required | | |
 | Fix Bugs | Required | Everyone | | |
-| Complete documentation | everyone | |
+| Complete documentation | Required | everyone | |
 
 ## Developer Ownership
 |Key Responsibility |Team Member|
