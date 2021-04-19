@@ -61,7 +61,7 @@
 | --- | --- | --- | ---: |
 | Medium/Hard difficulty | B-level | Luke | Complete |
 | Side-scrolling | A-Level | Luke | Complete |
-| Sound Effects | B-level |  | In Progress |
+| Sound Effects | B-level |  | Moved to Release Candidate |
 | Coins | A-level | Luke | Complete |
 | Power-ups | A-Level | Luke | Complete |
 | Following Enemies | A-Level | | Complete |
@@ -83,14 +83,17 @@
 
 | Project Feature | Type | Developer | Status |
 | --- | --- | --- | ---: |
+| Sound Effects | B-level |  | In Progress |
 | Schaub Mode | Bonus | | |
 | Moving Platfroms | Bonus | Luke | Not Started |
+| Collectables in level builder| Christopher | |
+| Finalize 3 levels | Christopher | |
 | Moving Clouds/Scenery | Bonus | Luke | Not Started |
 | Boss Battle | Bonus | | |
 | Infinite Mode | Bonus | Luke | Not Started |
-|Help Screen|Required|Reshi|Not Started|
-|About Screen|Required|Reshi|Not Started|
-|New Highscore congratulations screen|Not required|Reshi|In Progress|
+| Help Screen|Required|Reshi|Not Started|
+| About Screen|Required|Reshi|Not Started|
+| New Highscore congratulations screen|Not required|Reshi|In Progress|
 | Cheat Mode | B-Level | Luke | Not Started |
 
 
@@ -103,6 +106,7 @@
 | Update Road Map | Required | | |
 | Update README | Required | | |
 | Fix Bugs | Required | Everyone | | |
+| Complete documentation | everyone | |
 
 ## Developer Ownership
 |Key Responsibility |Team Member|
