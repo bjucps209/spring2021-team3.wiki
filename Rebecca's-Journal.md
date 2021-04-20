@@ -20,4 +20,5 @@
 |2021/04/15|loading time and getting sound effects| 3:00|
 |2021/04/16|trying to figure out timer and sound effects|5:00|
 |2021/04/17| tried to fix some problems |3:00|
-|  | **Total** | **38:55** |
+|2021/04/19|meet with team and fixed save and load blocks and collectibles |2:20|
+|  | **Total** | **41:15** |
