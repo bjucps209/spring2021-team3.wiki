@@ -93,7 +93,7 @@
 | Infinite Mode | Bonus | Luke | Not Started |
 | Help Screen|Required|Reshi|Not Started|
 | About Screen|Required|Reshi|Not Started|
-| New Highscore congratulations screen|Not required|Reshi|In Progress|
+| New Highscore congratulations screen|Not required|Reshi|Complete|
 | Cheat Mode | B-Level | Luke | Not Started |
 
 
