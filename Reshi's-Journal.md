@@ -16,4 +16,5 @@
 | 2021/04/15 | Completed Highscores screen display| 3:00 |
 | 2021/04/15 | Completed Qualifying High scores, worked on New High score screen, assets| 3:00|
 | 2021/04/19 | Team meeting to decide on levels and when score will qualify as high score, high scores screen testing, completed new High score screen| 3:00|
-|  | **Total** | **29:00** |
+|2021/04/21 | Fixed bug in Highscores screen display| 0:40 |
+|  | **Total** | **29:40** |
