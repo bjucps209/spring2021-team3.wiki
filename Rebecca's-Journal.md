@@ -21,4 +21,5 @@
 |2021/04/16|trying to figure out timer and sound effects|5:00|
 |2021/04/17| tried to fix some problems |3:00|
 |2021/04/19|meet with team and fixed save and load blocks and collectibles |2:20|
-|  | **Total** | **41:15** |
+|2021/04/23| load and save the current player power-ups|0:45|
+|  | **Total** | **42:00** |
