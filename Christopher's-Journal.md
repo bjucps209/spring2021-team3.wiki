@@ -26,4 +26,5 @@
 | 2021/04/20 | Team Meeting | 0:30 |
 | 2021/04/21 | Team Meeting | 0:30 |
 | 2021/04/21 | Fixed bugs in level builder | 1:00 |
-|  | **Total** | **26:50** |
+| 2021/04/22 | Removed ".dat" from file names in drop down | 0:30 |
+|  | **Total** | **27:20** |
