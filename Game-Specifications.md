@@ -99,6 +99,7 @@ This screen will display a list of the highest scores.
 
 ### Assets
 * [Assets Documentation](https://github.com/bjucps209/spring2021-team3/tree/main/DinoAdventure-Game/src/assets/images)
+
 *Title screen music - “Summers-in-Quirkyville” by Eric Matyas (www.soundimage.org)
 
 
