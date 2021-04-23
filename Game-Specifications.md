@@ -102,6 +102,8 @@ This screen will display a list of the highest scores.
 
 * Title screen music - “Summers-in-Quirkyville” by Eric Matyas (www.soundimage.org)
 
+* Sound Effects: Eric Matyas
+
 
 
 
