@@ -18,4 +18,5 @@
 | 2021/04/19 | Team meeting to decide on levels and when score will qualify as high score, high scores screen testing, completed new High score screen| 3:00|
 | 2021/04/21 | Fixed bug in Highscores screen display| 0:40 |
 | 2021/04/22 | Completed Help screen and About screen. Updated Title screen to reflect level progression changes|4:10 |
-|  | **Total** | **33:50** |
+| 2021/04/23 | Updated title screen player name functionality, collected sound effects for game play| 1:30 min|
+|  | **Total** | **35:20** |
