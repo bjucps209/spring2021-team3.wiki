@@ -91,8 +91,8 @@
 | Moving Clouds/Scenery | Bonus | Luke | Not Started |
 | Boss Battle | Bonus | | |
 | Infinite Mode | Bonus | Luke | Not Started |
-| Help Screen|Required|Reshi|Not Started|
-| About Screen|Required|Reshi|Not Started|
+| Help Screen|Required|Reshi|Complete|
+| About Screen|Required|Reshi|Complete|
 | New Highscore congratulations screen|Not required|Reshi|Complete|
 | Cheat Mode | B-Level | Luke | Not Started |
 
