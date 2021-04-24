@@ -30,7 +30,7 @@
 | --- | --- | --- | ---: |
 | Basic Game Logic | B-level | Luke  | Complete |
 | Main Menu (High Score, Help, Title, About) | B-Level | Reshi | Complete |
-| Serialization/De-serialization| B-level | Rebecca | In Progress |
+| Serialization/De-serialization| B-level | Rebecca | Complete |
 | Basic Level Designer | Required | Christopher | Complete | 
 | Title Screen | Required | Reshi | Complete |  
 | HighScores Load/Save | Required | Reshi | Complete |
@@ -38,7 +38,7 @@
 | Basic Enemies | B-level | | Complete |
 | Basic Obstacles | B-level | | Complete |
 | Cheat Mode | B-Level | Luke | Moved to beta |
-| Save/Load Working | B-Level | Rebecca | In Progress |
+| Save/Load Working | B-Level | Rebecca | Complete |
 | 1 working lvl | B-level | Christopher | Complete |
 | Player Health | B-Level | Luke | Started |
 | Easy Difficulty | B-level | |
@@ -85,7 +85,7 @@
 | --- | --- | --- | ---: |
 | Sound Effects | B-level |  | In Progress |
 | Schaub Mode | Bonus | | |
-| Moving Platfroms | Bonus | Luke | Not Started |
+| Moving Platforms | Bonus | Luke | Not Started |
 | Collectables in level builder| Bonus | Christopher | |
 | Finalize 3 levels | A-level | Christopher | |
 | Moving Clouds/Scenery | Bonus | Luke | Not Started |
