@@ -76,25 +76,24 @@
 
 | Project Management | Type | Developer | Status |
 | --- | --- | ----| ---:|
-| Alpha Push | Required | | |
-| Journals | Required | All| |
-| Update Road Map | Required | | |
+| Alpha Push | Required | Luke | Not Started |
+| Journals | Required | All | Not Started |
+| Update Road Map | Required | All | In Progress |
 | Update README | Required | | |
 
 | Project Feature | Type | Developer | Status |
 | --- | --- | --- | ---: |
-| Sound Effects | B-level |  | In Progress |
-| Schaub Mode | Bonus | | |
-| Moving Platforms | Bonus | Luke | Not Started |
-| Collectables in level builder| Bonus | Christopher | |
-| Finalize 3 levels | A-level | Christopher | |
-| Moving Clouds/Scenery | Bonus | Luke | Not Started |
-| Boss Battle | Bonus | | |
-| Infinite Mode | Bonus | Luke | Not Started |
+| Sound Effects | B-level | Luke/Reshi | In Progress |
+| Schaub Mode | Bonus | Luke | Complete |
+| Moving Platforms | Bonus | Luke | Cancelled |
+| Collectables in level builder| Bonus | Christopher | Complete |
+| Finalize 3 levels | A-level | Christopher | Complete |
+| Moving Clouds/Scenery | Bonus | Luke | In Progress |
+| Boss Battle | Bonus | Luke | Complete |
+| Infinite Mode | Bonus | Luke | Cancelled |
 | Help Screen|Required|Reshi|Complete|
 | About Screen|Required|Reshi|Complete|
-| New Highscore congratulations screen|Not required|Reshi|Complete|
-| Cheat Mode | B-Level | Luke | Not Started |
+| Cheat Mode | B-Level | Luke | Complete |
 
 
 
