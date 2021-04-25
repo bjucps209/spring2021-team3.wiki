@@ -52,7 +52,7 @@
 
 | Project Management | Type | Developer | Status |
 | --- | --- | ----| ---:|
-| Alpha Push | Required | Luke | Complete |
+| Beta Push | Required | Luke | Complete |
 | Journals | Required | All | Complete |
 | Update Road Map | Required | All | Complete |
 | Update README | Required | | Complete |
@@ -76,19 +76,19 @@
 
 | Project Management | Type | Developer | Status |
 | --- | --- | ----| ---:|
-| Alpha Push | Required | Luke | Not Started |
-| Journals | Required | All | Not Started |
-| Update Road Map | Required | All | In Progress |
+| Release Candidate Push | Required | Luke | Complete |
+| Journals | Required | All | Complete |
+| Update Road Map | Required | All | Complete |
 | Update README | Required | | |
 
 | Project Feature | Type | Developer | Status |
 | --- | --- | --- | ---: |
-| Sound Effects | B-level | Luke/Reshi | In Progress |
+| Sound Effects | B-level | Luke/Reshi | Complete |
 | Schaub Mode | Bonus | Luke | Complete |
 | Moving Platforms | Bonus | Luke | Cancelled |
 | Collectables in level builder| Bonus | Christopher | Complete |
 | Finalize 3 levels | A-level | Christopher | Complete |
-| Moving Clouds/Scenery | Bonus | Luke | In Progress |
+| Moving Clouds/Scenery | Bonus | Luke | Moved to Final Release (POLISH) |
 | Boss Battle | Bonus | Luke | Complete |
 | Infinite Mode | Bonus | Luke | Cancelled |
 | Help Screen|Required|Reshi|Complete|
@@ -100,8 +100,9 @@
 ## Final Release Wed April 28
 | Project Management | Type | Developer | Status |
 | --- | --- | ----| ---:|
-| Alpha Push | Required | | |
+| Final Push | Required | | |
 | Journals | Required | All| |
+| Moving Clouds/Scenery | Bonus | Luke |  |
 | Update Road Map | Required | | |
 | Update README | Required | | |
 | Fix Bugs | Required | Everyone | | |
