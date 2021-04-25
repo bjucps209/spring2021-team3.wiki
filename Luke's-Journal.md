@@ -19,4 +19,9 @@
 | 2021/04/14 | Adding side-scrolling and parallax background | 2:15 |
 | 2021/04/16 | Fixing bugs | 1:30 |
 | 2021/04/17 | Code cleanup, adding goals, and adding Collectables | 4:15 |
-|  | **Total** | **36:45** |
+| 2021/04/22 | Made effects serializable | 2:00 |
+| 2021/04/23 | Added cheat mode | 1:00 |
+| 2021/04/24 | Added top-bottom scrolling | 1:00 |
+| 2021/04/24 | Added Schaub mode/boss battle | 2:00 |
+| 2021/04/24 | Added sound effects | 2:00 |
+|  | **Total** | **44:45** |
