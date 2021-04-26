@@ -20,7 +20,9 @@
 |2021/04/15|loading time and getting sound effects| 3:00|
 |2021/04/16|trying to figure out timer and sound effects|5:00|
 |2021/04/17| tried to fix some problems |3:00|
-|2021/04/19|meet with team and fixed save and load blocks and collectibles |2:20|
+|2021/04/19| meet with the team and fixed save and load blocks and collectibles |2:20|
 |2021/04/23| load and save the current player power-ups|0:45|
-|2021/04/23| found and fix a bug in serialization |1:40|
-|2021/04/24| **Total** | **43:40** |
+|2021/04/24| found and fix a bug in serialization |1:40|
+|2021/04/25|fixed this bug: entity X and Y velocities aren't saved and loaded |0:15|
+|2021/04/26|debugging serialization made the program be able to save and load |2:20|
+| | **Total** | **46:15** |
