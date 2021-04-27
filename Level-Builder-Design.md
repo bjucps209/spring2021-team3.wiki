@@ -20,7 +20,7 @@ The second section will hold the Spawn point of the level
 Spawn x location (int)
 Spawn y location (int)
 ```
-# Goals
+* Goals
 
 ```
 numverOfGaols (int)
@@ -31,7 +31,7 @@ numverOfGaols (int)
    Width (int)
 ```
 
-# Enemies
+* Enemies
 
 ```
 numberOfEntities (int)
@@ -43,7 +43,7 @@ numberOfEntities (int)
    width (int)
    height (int)
 ```
-# obstacles 
+* obstacles 
 ```
 numberOfSurfaces (int)
 (for each surface)
@@ -54,7 +54,7 @@ numberOfSurfaces (int)
    width (int)
    height (int)
 ```
-# Collectables
+* Collectables
 ```
 numberOfCollectables (int)
    type (string)
