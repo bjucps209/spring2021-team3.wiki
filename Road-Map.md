@@ -3,18 +3,18 @@
 ## Design Saturday April 3
 | Project Management | Type | Developer | Status |
 | --- | --- | ----| ---:|
-| Road Map | Required | Zuehlke | |
-| Class Diagram | Required | Luke | |
-| Game Specification | Required | Everyone | |
-| Individual Designs | Required | Each Person Gets One Documnent| |
+| Road Map | Required | Zuehlke | Complete |
+| Class Diagram | Required | Luke | Complete |
+| Game Specification | Required | Everyone | Complete |
+| Individual Designs | Required | Each Person Gets One Documnent| Complete |
 | Journals | Required | Everyone |  Complete | 
 
 | Project Feature | Type | Developer | Status |
 | --- | --- | ----| ---:|
-| Model Design | Required | Luke | |
-| High Score Design | Required | Reshi | |
-| Level Builder Design | Required | Christopher | |
-| Serialization Design | Required | Rebecca | |
+| Model Design | Required | Luke | Complete |
+| High Score Design | Required | Reshi | Complete |
+| Level Builder Design | Required | Christopher | Complete  |
+| Serialization Design | Required | Rebecca | Complete |
 
 
 ## Alpha: Saturday April 10
@@ -41,10 +41,10 @@
 | Save/Load Working | B-Level | Rebecca | Complete |
 | 1 working lvl | B-level | Christopher | Complete |
 | Player Health | B-Level | Luke | Started |
-| Easy Difficulty | B-level | |
+| Easy Difficulty | B-level | Complete |
 | Coins | A-level | | Moved to Beta |
 | WorldBuilder save/load | B-level | Christopher | Complete |
-| Scoring System | B-level | | |
+| Scoring System | B-level | | Moved to Beta |
 
 
 
@@ -79,7 +79,7 @@
 | Release Candidate Push | Required | Luke | Complete |
 | Journals | Required | All | Complete |
 | Update Road Map | Required | All | Complete |
-| Update README | Required | | |
+| Update README | Required | | Complete |
 
 | Project Feature | Type | Developer | Status |
 | --- | --- | --- | ---: |
