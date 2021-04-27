@@ -41,7 +41,7 @@
 | Save/Load Working | B-Level | Rebecca | Complete |
 | 1 working lvl | B-level | Christopher | Complete |
 | Player Health | B-Level | Luke | Started |
-| Easy Difficulty | B-level | Complete |
+| Easy Difficulty | B-level | | Complete |
 | Coins | A-level | | Moved to Beta |
 | WorldBuilder save/load | B-level | Christopher | Complete |
 | Scoring System | B-level | | Moved to Beta |
