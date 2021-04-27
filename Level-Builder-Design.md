@@ -14,7 +14,24 @@ The first section of the file will hold details for the level:
 Level Height (int)
 Level Width (int)
 ```
-The second section will hold the entities of the level (the enemies)
+The second section will hold the Spawn point of the level
+
+```
+Spawn x location (int)
+Spawn y location (int)
+```
+# Goals
+
+```
+numverOfGaols (int)
+(for each goal)
+   xCenterPoint()
+   yCenterPoint()
+   Height (int)
+   Width (int)
+```
+
+# Enemies
 
 ```
 numberOfEntities (int)
@@ -25,14 +42,8 @@ numberOfEntities (int)
    Ycoordinate (int)
    width (int)
    height (int)
-   weight (double)
-   xVelocity (double)
-   yVelocity (double)
 ```
-
-The third section will hold the obstacles 
-
-
+# obstacles 
 ```
 numberOfSurfaces (int)
 (for each surface)
@@ -42,6 +53,13 @@ numberOfSurfaces (int)
    Ycoordinate (int)
    width (int)
    height (int)
+```
+# Collectables
+```
+numberOfCollectables (int)
+   type (string)
+   x location (int)
+   y location (int)
 ```
 ## Source Code Links
 
