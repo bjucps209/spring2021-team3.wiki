@@ -28,6 +28,8 @@ Save and Load supports saving a game during any point of the game in either norm
 
 * [Serialization test](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/model/SerializationTest.java)
 
+* [Level serialize/ deserialize](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/model/Level.java)
+
 ## Design Review
 
 4/3/2021 at 5:15
