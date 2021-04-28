@@ -30,4 +30,5 @@
 | 2021/04/23 | Added level progression  | 2:30 |
 | 2021/04/26 | Team meeting/bug fixing  | 1:00 |
 | 2021/04/23 | Added Documentation for the level buildr  | 2:30 |
-|  | **Total** | **33:10** |
+| 2021/04/23 | Updated Game specification  | 1:00 |
+|  | **Total** | **34:10** |
