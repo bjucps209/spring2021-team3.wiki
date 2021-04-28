@@ -46,7 +46,7 @@ all items are either found in the level or randomly dropped by enemies when the 
 
 `Large Coin` gives the player `100` points.
 
-![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/collectables/coinpoweriup.png)
+![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/collectables/coinpowerup.png)
 
 ## Types of Enemies
 
