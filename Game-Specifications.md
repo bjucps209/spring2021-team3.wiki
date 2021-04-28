@@ -115,7 +115,7 @@ At any time while a level is being played, the player can pause the level and sa
 ## Scoring
 
 Points are scored, collecting items. Extra time will be rewarded based on how much time is left at level completion.
-defeating enemies will reward the player with `25` points, and collecting items will gain `10` points each. Every second remaining on the clock will reward the player with `1` point.
+Every second remaining on the clock will reward the player with `1` point.
 
 `Score` = `Coines collected` * `25` + `Large Coins collected` * `100` + `Time Remaining` + `difficultyBonus`
 
