@@ -1,13 +1,17 @@
 # Serialization Design
 ## Logic for Save and Load
-I am going to create a binary file to save each variable in the game model. There will be a save and load method in the model class. Both methods will take the String name of the binary file for its parameters. To save and load all the enemies, the number of enemies will be saved with all the enemies and the load method will then loop through the deserialize method for all enemies.
+I am going to create a binary file to save each variable in the game model. There will be a save and load method in the model class. Both methods will take the String name of the binary file for its parameters. Game properties like that player and currentLevel will use the serialize/deserialized method in its class. The serialize method will pass the writer and go through the variables of the class and write their values. The deserialize method will pass the reader and read and set the variables to what there were saved as. 
 
 
-In the save method, I use DataInputStream to write things to the file passed in by the parameters. I will start by writing the values of simple variables like the game clock and points. Then the method will use the serialize method of the player, enemies, and other game objects that have their own classes for the other objects in the game. The parameters of the serialize methods will take the instance of DataInputReader that the save method is using. 
+The save method uses DataInputStream to write things to the file passed in by the parameters. I will go through the list of Game properties and save them. For the properties that have their own class with a serialize method like level and player, those methods will be called to do the serialization work. The load method will use DataOutputStream to read the binary file and set the model’s objects to the values saved objects in the binary file. This method will use the deserialize methods in the player and level class. 
 
-The load method will use DataOutputStream to read the binary file and set the model’s objects to the values saved objects in the file. This method will use the deserialize methods of the game model objects to read the different types of objects. 
+Save and Load supports saving a game during any point of the game in either normal or custom mode. However, a saved game that was running in Schaub mode will not load like it is a custom level. 
 
 ## Save File Format
+* String for userName
+* int for id
+* int for score
+* Boolean for cheating
 * int number for incurrentLevelIndex variable
 * int number for the difficulty
 * saves the player saves play property in this order: direction, state, scorePropertY, healthProperty, X and Y centerPoint, effect list, x and y velocity.
