@@ -20,6 +20,10 @@ The Map will be built out of blocks of various types laid out in a grid pattern.
 
 ![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/world/ground-2.png)
 
+Upon reaching the flag, the level will end, and the player can choose to continue or go to menu.
+
+![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/world/finish-flag.png)
+
 ## Items
 
 all items are either found in the level or randomly dropped by enemies when the player kills them.
