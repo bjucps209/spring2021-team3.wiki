@@ -130,7 +130,8 @@ difficultyBonus:
 
 ## Level Designer
 
-The Designer will be a standalone application that can create and save levels, that can then be played in `Custom` mode.
+The Designer will be a standalone application that can create and save levels, that can then be played in `Custom` mode. 
+To make a level in the level builder, simply enter a name in click `create`. Once the level is created, click on the buttons on the left to add items to the level. Once you click an item, it will appear on the level. Click and drag the item to move it to the desired location. `delete` items by right-clicking them. Ensure to place a flag at the end of the level to make it completable. Once your done ensure to click `save` so your changes to the level will be saved. You can change the level your currently editing by choosing a level in the drop down menu at the top left, and clicking load, any unsaved changes at the time of load will be lost.
 
 
 ### Title Screen
