@@ -2,26 +2,6 @@
 
 This document contains the specifications of our Dino Adventure Game.
 
-## Characters and Objects
-
-The player will control Dino, the main character of the game.
-
-![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/player/player-standing-right-1.png)
-
-The Map will be built out of blocks laid out in a grid pattern.
-
-![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/world/ground-2.png)
-
-Mushrooms will be items that can be collected to gain `5 HP` and give points.
-
-![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/world/mushroom-1.png)
-
-There will be two types of power-ups. 
-
-One that makes the character move faster and jump higher.
-
-The other
-
 ## Story
 
 The main character is a cute dinosaur that is trying to find his way home. Guide Dino through the stage and find his way back home. Be careful, the path will be torturous, filled with obstacles and dangerous enemies! 
@@ -30,7 +10,59 @@ The main character is a cute dinosaur that is trying to find his way home. Guide
 
 By walking left and right, and jumping, the player will navigate through the map, attacking enemies, navigating obstacles until the player gets to the end of the level. Once at the end of the level, the game will end and the score will be calculated.
 
- 
+## Characters and Objects
+
+The player will control Dino, the main character of the game.
+
+![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/player/player-standing-right-1.png)
+
+The Map will be built out of blocks of various types laid out in a grid pattern.
+
+![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/world/ground-2.png)
+
+## Items
+
+all items are either found in the level or randomly dropped by enemies when the player kills them.
+
+`HP-power-up` will be items that can be collected to gain `5 HP` and give points.
+
+![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/collectables/healthpowerup.png)
+
+`Feather` boosts Dino's jumping height. Powerup is lost upon taking damage.
+
+![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/collectables/featherpowerup.png)
+
+`Coin` gives the player `+25` `Score`. Either found in the level or dropped from upon enemy death.
+
+![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/collectables/coin.png)
+
+`Speed-Powerup` Boosts Dino's movement speed for `10` seconds
+
+![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/collectables/speedpowerup.png)
+
+`Large Coin` gives the player `100` points.
+
+![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/collectables/coin.png)
+
+## Types of Enemies
+
+The `fleeing-Enemy` tries to avoid the player by moving away from the player, sadly they often end up walking off the edge. But don't feel bad for them, they're the enemy.
+
+ ![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/enemies/following-standing-left-1.png)
+
+The `Jumping-Enemy` is the most formidable enemy in the game. He moves in short hopes and will try to knock into Dino, causing him to lose `HP` or even push him off the level.
+
+![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/enemies/jumping-standing-right-1.png)
+
+And last, but not least, the `Wandering-Enemy` who slowly and randomly moves around. 
+
+![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/enemies/wandering-standing-right-1.png)
+
+The `Following-Enemy` slowly moves toward Dino. 
+
+![](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/enemies/fleeing-standing-left-1.png)
+
+
 ### Player Health
 
 Dino will have health points depending on the difficulty of the game, if he runs into an enemy he will lose `5 HP`, if Dino loses all his HP he dies.
@@ -42,12 +74,13 @@ If the player touches the enemy on the top, the enemy will be defeated, if the p
 
 ### Difficulty Level
 
-`Easy` the player will start with `20 HP` and will have 500 seconds to finish the level.
+`Easy` the player will start with `20 HP` and will have `500` seconds to finish the level.
 
-`Medium` the player will start with `15 HP` and will have 400 seconds to finish the level.
+`Medium` the player will start with `15 HP` and will have `400` seconds to finish the level.
 
-`Hard` the player will start with `10 HP` and will have 300 seconds to finish the level.
+`Hard` the player will start with `10 HP` and will have `300` seconds to finish the level.
 
+`Cheat` In Cheat Mode the player will be invulnerable to enemy attacks, and time will be unlimited.
 
 ### Player Death
 
@@ -55,21 +88,36 @@ If the player runs out of `HP` the round will end, and a screen will pop up and 
 
 ### Enemy Death
 
-Dino can defeat an enemy by jumping on its head. Once an enemy is defeated it will be removed from the world, and the player will gain points.
+Dino can defeat an enemy by jumping on its head. Once an enemy is defeated it will be removed from the world, and drop random `Items`
 
 ### Game Controls
 
-Dino can move left, with the `A` key or right with the `D` key, or jump with the `W` or `Space` keys. Once in the air, Dino will be pulled to the ground by gravity.
+Dino can be controlled with the arrow keys. Once in the air, Dino will be pulled to the ground by gravity.
 
-### Cheat Mode
-In Cheat Mode the player will be invulnerable to enemy attacks, and time will be unlimited.
+## Game-Modes
+
+### Normal
+
+* Play through three levels in a row, score will be kept through the playthrough. Only game mode where High scores are calculated
+
+### Custom
+
+* Play a level that was created in the level builder program
+
+### Shuab
+
+* `Unknown`
+
+## Saving/Loading
+
+At any time while a level is being played, the player can pause the level and save. This save can then be loaded to restore the game to the state of the game when the game was saved.
 
 ## Scoring
 
-Points are scored by defeating enemies, collecting items. Extra time will be rewarded based on how much time is left at level completion.
+Points are scored, collecting items. Extra time will be rewarded based on how much time is left at level completion.
 defeating enemies will reward the player with `25` points, and collecting items will gain `10` points each. Every second remaining on the clock will reward the player with `1` point.
 
-`Score` = `Enemies Defeated` * `25` + `Items Collected` * `10` + `Time Remaining` + `difficultyBonus`
+`Score` = `Coines collected` * `25` + `Large Coins collected` * `100` + `Time Remaining` + `difficultyBonus`
 
 difficultyBonus:
 `Easy: 100`
@@ -78,7 +126,7 @@ difficultyBonus:
 
 ## Level Designer
 
-The Designer will be a standalone application that can create and save levels, that can then be played in the game.
+The Designer will be a standalone application that can create and save levels, that can then be played in `Custom` mode.
 
 
 ### Title Screen
@@ -87,7 +135,7 @@ This is the first screen that is displayed. It will have a main menu where the p
 
 ### Help Screen
 
-This screen will give the player step by step instructions to play the game. It shows the controls for the game, and details of how it's scored.
+This screen will give the player step-by-step instructions to play the game. It shows the controls for the game, and details of how it's scored.
 
 ### About Screen
 
