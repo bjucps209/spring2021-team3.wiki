@@ -20,4 +20,6 @@
 | 2021/04/22 | Completed Help screen and About screen. Updated Title screen to reflect level progression changes|4:10 |
 | 2021/04/23 | Updated title screen player name functionality, collected sound effects for game play| 1:30 |
 | 2021/04/26 | Updated Auxiliary screens polish| 2:06 |
-|  | **Total** | **37:26** |
+| 2021/04/27 | Updated Auxiliary screens polish| 1:00 |
+| 2021/04/28 | Final Release| 1:05 |
+|  | **Total** | **39:31** |
