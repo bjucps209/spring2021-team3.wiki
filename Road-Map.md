@@ -102,7 +102,7 @@
 | --- | --- | ----| ---:|
 | Final Push | Required | | |
 | Journals | Required | All| |
-| Moving Clouds/Scenery | Bonus | Luke |  |
+| Moving Clouds/Scenery | Bonus | Luke | Not-implimented |
 | Update Road Map | Required | | |
 | Update README | Required | | |
 | Fix Bugs | Required | Everyone | | |
