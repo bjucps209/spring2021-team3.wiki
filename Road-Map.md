@@ -103,9 +103,9 @@
 | Final Push | Required | Christopher | Complete|
 | Journals | Required | All| Complete |
 | Moving Clouds/Scenery | Bonus | Luke | Not-implimented |
-| Update Road Map | Required |Everyone| |
-| Update README | Required | | Complete|
-| Fix Bugs | Required | Everyone | | Complete |
+| Update Road Map | Required |Everyone| Complete |
+| Update README | Required | Christopher |Complete|
+| Fix Bugs | Required | Everyone | Complete |
 | Complete documentation | Required | everyone | Complete |
 
 ## Developer Ownership
