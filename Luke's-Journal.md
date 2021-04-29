@@ -24,4 +24,5 @@
 | 2021/04/24 | Added top-bottom scrolling | 1:00 |
 | 2021/04/24 | Added Schaub mode/boss battle | 2:00 |
 | 2021/04/24 | Added sound effects | 2:00 |
-|  | **Total** | **44:45** |
+| 2021/04/28 | Cleaned up/commented code | 2:00 |
+|  | **Total** | **46:45** |
