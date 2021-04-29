@@ -31,4 +31,5 @@
 | 2021/04/26 | Team meeting/bug fixing  | 1:00 |
 | 2021/04/26 | Added Documentation for the level buildr  | 2:30 |
 | 2021/04/27 | Updated Game specification  | 1:00 |
-|  | **Total** | **34:10** |
+| 2021/04/2 | Added file header and commits  | 2:00 |
+|  | **Total** | **36:10** |
