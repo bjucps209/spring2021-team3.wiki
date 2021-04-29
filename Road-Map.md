@@ -100,13 +100,13 @@
 ## Final Release Wed April 28
 | Project Management | Type | Developer | Status |
 | --- | --- | ----| ---:|
-| Final Push | Required | | |
-| Journals | Required | All| |
+| Final Push | Required | Christopher | Complete|
+| Journals | Required | All| Complete |
 | Moving Clouds/Scenery | Bonus | Luke | Not-implimented |
 | Update Road Map | Required |Everyone| |
-| Update README | Required | | |
-| Fix Bugs | Required | Everyone | | |
-| Complete documentation | Required | everyone | |
+| Update README | Required | | Complete|
+| Fix Bugs | Required | Everyone | | Complete |
+| Complete documentation | Required | everyone | Complete |
 
 ## Developer Ownership
 |Key Responsibility |Team Member|
