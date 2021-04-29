@@ -26,5 +26,5 @@
 |2021/04/25|fixed this bug: entity X and Y velocities aren't saved and loaded |0:15|
 |2021/04/26|debugging serialization made the program be able to save and load |2:20|
 |2021/04/27|debugging|1:00|
-|2021/04/28|debugging/final release|2:00|
-| | **Total** | **49:15** |
+|2021/04/28|debugging/final release|1:45|
+| | **Total** | **49:00** |
