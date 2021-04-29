@@ -1,4 +1,5 @@
 # Dino Adventure
+![Title screen screenshot](https://github.com/bjucps209/spring2021-team3/blob/main/DinoAdventure-Game/src/assets/images/TitleScreen/Title%20screen%20image.jpg)
 
 ## Project overview
 
