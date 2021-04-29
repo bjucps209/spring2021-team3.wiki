@@ -69,6 +69,7 @@
 | Additional built-in levels | A-Level | Christopher | Complete |
 | Highscores screen|Required|Reshi|Complete|
 | Qualifying Highscores|Required|Reshi|Complete|
+| New High score Congratulations screen|Not Required|Reshi|Complete|
 | Cheat Mode | B-Level | Luke | Moved to Release Candidate |
 
 
