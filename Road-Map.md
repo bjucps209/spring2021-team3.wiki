@@ -103,7 +103,7 @@
 | Final Push | Required | | |
 | Journals | Required | All| |
 | Moving Clouds/Scenery | Bonus | Luke | Not-implimented |
-| Update Road Map | Required | | |
+| Update Road Map | Required |Everyone| |
 | Update README | Required | | |
 | Fix Bugs | Required | Everyone | | |
 | Complete documentation | Required | everyone | |
